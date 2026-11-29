@@ -1,0 +1,1933 @@
+[
+  {
+    "id": "client-gentle",
+    "number": "01",
+    "section": "clients",
+    "slug": "jessie-luck-gentle",
+    "client": "Jessie Luck — Gentle",
+    "year": "2025",
+    "category": "Art Direction, Album Packaging & Zine",
+    "role": "Art Direction, Cover Artwork, Vinyl/CD Packaging & Editorial Zine",
+    "credits": "Art Direction & Design: Semyon Shvetsov · Artist: Jessie Luck",
+    "summary": "Complete visual direction, album cover, vinyl/CD packaging, and print zine for Jessie Luck’s 10-track album Gentle.",
+    "challenge": "Build a cohesive visual world for a personal, multi-faceted 10-track release that bridges raw nocturnal photography with restrained, iconic album packaging.",
+    "approach": "Designed a custom hand-drawn \"G\" monogram on stark white for the cover and vinyl labels, paired with a dark-toned editorial zine featuring flash portraiture, intimate typography, and physical print textures.",
+    "outcome": "Delivered the full visual release system across streaming cover art, 10-track vinyl and CD sleeves, print booklet, and campaign photography.",
+    "slots": [
+      {
+        "id": "gentle-s1",
+        "kind": "image",
+        "src": "media/thumb/gentle_01.webp",
+        "fullSrc": "media/full/gentle_01.webp",
+        "alt": "Jessie Luck — Gentle editorial zine cover",
+        "position": 1
+      },
+      {
+        "id": "gentle-s2",
+        "kind": "image",
+        "src": "media/thumb/gentle_08.webp",
+        "fullSrc": "media/full/gentle_08.webp",
+        "alt": "Jessie Luck — Gentle vinyl record and silver inner sleeve",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "gentle-sl1",
+        "kind": "image",
+        "src": "media/full/gentle_01.webp",
+        "alt": "Jessie Luck — Gentle print zine cover",
+        "role": "Editorial Zine Cover",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl2",
+        "kind": "image",
+        "src": "media/full/gentle_02.webp",
+        "alt": "Jessie Luck — Gentle zine spread with portrait",
+        "role": "Editorial Zine Spread",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl3",
+        "kind": "image",
+        "src": "media/full/gentle_03.webp",
+        "alt": "Jessie Luck — night flash photography",
+        "role": "Campaign Photography & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl4",
+        "kind": "image",
+        "src": "media/full/gentle_04.webp",
+        "alt": "Jessie Luck — Gentle typographic campaign frame",
+        "role": "Campaign Visual & Typography",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl5",
+        "kind": "image",
+        "src": "media/full/gentle_05.webp",
+        "alt": "Jessie Luck — Gentle album cover artwork",
+        "role": "Album Cover & Custom Monogram",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl6",
+        "kind": "image",
+        "src": "media/full/gentle_06.webp",
+        "alt": "Jessie Luck — Gentle streaming release preview",
+        "role": "Digital & Streaming Presentation",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl7",
+        "kind": "image",
+        "src": "media/full/gentle_07.webp",
+        "alt": "Jessie Luck — Gentle front and back album sleeve with 10-track tracklist",
+        "role": "Front & Back Sleeve Packaging",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl8",
+        "kind": "image",
+        "src": "media/full/gentle_08.webp",
+        "alt": "Jessie Luck — Gentle vinyl record and metallic sleeve",
+        "role": "Vinyl Pressing & Center Label",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-1",
+    "number": "02",
+    "section": "clients",
+    "slug": "echotypes-art-direction",
+    "client": "Echotypes",
+    "year": "2025",
+    "category": "Art Direction & Brand Positioning",
+    "location": "Moscow",
+    "role": "Art Direction, Key Visuals & Brand Positioning",
+    "credits": "Semyon Shvetsov · fābula HQ, Moscow",
+    "summary": "Brand positioning, key visuals, and communication system for Echotypes, an independent Moscow music event series at fābula HQ.",
+    "challenge": "Establish a distinctive visual voice for a recurring underground music series across multiple editions (Volume01, Echotypes Live) without relying on generic club flyer tropes.",
+    "approach": "Built a cohesive visual system combining direct-flash photography, blackletter and neo-grotesque typography, and high-contrast editorial layouts across posters and digital announcements.",
+    "outcome": "Delivered a scalable visual communication kit and key visuals deployed across recurring live editions at fābula HQ.",
+    "slots": [
+      {
+        "id": "echotypes-s1",
+        "kind": "image",
+        "src": "media/thumb/echotypes_01.webp",
+        "fullSrc": "media/full/echotypes_01.webp",
+        "alt": "Echotypes Live — key visual 01",
+        "position": 1
+      },
+      {
+        "id": "echotypes-s2",
+        "kind": "image",
+        "src": "media/thumb/echotypes_04.webp",
+        "fullSrc": "media/full/echotypes_04.webp",
+        "alt": "Echotypes Live — key visual 02",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "echotypes-sl1",
+        "kind": "image",
+        "src": "media/full/echotypes_01.webp",
+        "alt": "Echotypes Live — key visual 01",
+        "role": "Art Direction, Key Visuals & Brand Positioning",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl2",
+        "kind": "image",
+        "src": "media/full/echotypes_04.webp",
+        "alt": "Echotypes Live — red/white key visual",
+        "role": "Key Visual & Communication System",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl3",
+        "kind": "image",
+        "src": "media/full/echotypes_03.webp",
+        "alt": "Echotypes — lineup poster",
+        "role": "Art Direction & Poster Design",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl4",
+        "kind": "image",
+        "src": "media/full/echotypes_02.webp",
+        "alt": "Volume01 — lineup poster",
+        "role": "Brand Positioning & Visual Communications",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      }
+    ]
+  },
+  {
+    "id": "client-2",
+    "number": "03",
+    "section": "clients",
+    "slug": "kintsugi-jewelry",
+    "client": "Kintsugi Jewelry",
+    "year": "2024",
+    "category": "Brand Platform & Art Direction",
+    "location": "Lisbon, Portugal",
+    "role": "Brand Platform, Visual Identity & Art Direction",
+    "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal",
+    "summary": "Brand platform, visual identity, and art direction for Kintsugi Jewelry, an independent handmade jewelry label based in Lisbon.",
+    "challenge": "Translate a tactile, one-of-a-kind craft — combining lacquer-inspired repair techniques and raw salt-and-pepper stones — into a restrained contemporary luxury identity that avoids literal clichés.",
+    "approach": "Developed the brand platform, typographic identity, packaging direction, and photography/motion language built around mineral textures, stark negative space, and imperfect geometry.",
+    "outcome": "Delivered a complete visual identity system spanning logo, packaging, campaign motion, and digital touchpoints for the brand’s Lisbon launch.",
+    "slots": [
+      {
+        "id": "kintsugi-jewelry-s1",
+        "kind": "video",
+        "src": "media/video/rMWSRXLRvjh5FSRBAEd1rezfbDE.mp4",
+        "fullSrc": "media/full/V1TS935v2yI2tXch4Axefm6Sc.webp",
+        "alt": "Kintsugi Jewelry — visual 1",
+        "position": 1,
+        "poster": "media/poster/rMWSRXLRvjh5FSRBAEd1rezfbDE.webp"
+      },
+      {
+        "id": "kintsugi-jewelry-s2",
+        "kind": "image",
+        "src": "media/thumb/V1TS935v2yI2tXch4Axefm6Sc.webp",
+        "fullSrc": "media/full/V1TS935v2yI2tXch4Axefm6Sc.webp",
+        "alt": "Kintsugi Jewelry — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "kintsugi-jewelry-sl1",
+        "kind": "video",
+        "src": "media/video/rMWSRXLRvjh5FSRBAEd1rezfbDE.mp4",
+        "alt": "Kintsugi Jewelry — slide 1",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal",
+        "poster": "media/poster/rMWSRXLRvjh5FSRBAEd1rezfbDE.webp"
+      },
+      {
+        "id": "kintsugi-jewelry-sl2",
+        "kind": "image",
+        "src": "media/full/V1TS935v2yI2tXch4Axefm6Sc.webp",
+        "alt": "Kintsugi Jewelry — slide 2",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl3",
+        "kind": "image",
+        "src": "media/full/1v1LjK59Yc25kqk67g2ZAbUmao.webp",
+        "alt": "Kintsugi Jewelry — slide 3",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl4",
+        "kind": "image",
+        "src": "media/full/lv3F7PYT1uEU9kLIHxPUj4yqo.webp",
+        "alt": "Kintsugi Jewelry — slide 4",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl5",
+        "kind": "image",
+        "src": "media/full/715GbvvlEUFjqKc7x6A3dW9yidw.webp",
+        "alt": "Kintsugi Jewelry — slide 5",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl6",
+        "kind": "video",
+        "src": "media/video/AK8xdTs3Xz9f7OinK7z7o5sQl2I.mp4",
+        "alt": "Kintsugi Jewelry — slide 6",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal",
+        "poster": "media/poster/AK8xdTs3Xz9f7OinK7z7o5sQl2I.webp"
+      },
+      {
+        "id": "kintsugi-jewelry-sl7",
+        "kind": "image",
+        "src": "media/full/27mg5HrvVr4HT6KibdnTe1MWI.webp",
+        "alt": "Kintsugi Jewelry — slide 7",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl8",
+        "kind": "image",
+        "src": "media/full/aPTst4bY9OR2YDN29IHbe8Ds0E.webp",
+        "alt": "Kintsugi Jewelry — slide 8",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl9",
+        "kind": "image",
+        "src": "media/full/E9w4SO5Fm5kVTgedJq4Ikr1qA.webp",
+        "alt": "Kintsugi Jewelry — slide 9",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl10",
+        "kind": "image",
+        "src": "media/full/8013weofebp31keHtcwunT7DU.webp",
+        "alt": "Kintsugi Jewelry — slide 10",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl11",
+        "kind": "image",
+        "src": "media/full/B1xZchfsZ4mP0bEBtjRDedrD5I.webp",
+        "alt": "Kintsugi Jewelry — slide 11",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl12",
+        "kind": "image",
+        "src": "media/full/glB9t0heK4SszLtUyvjvmWNRmwI.webp",
+        "alt": "Kintsugi Jewelry — slide 12",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      },
+      {
+        "id": "kintsugi-jewelry-sl13",
+        "kind": "image",
+        "src": "media/full/RdUQgStpdPeylyyfDKP4Famwg5Y.webp",
+        "alt": "Kintsugi Jewelry — slide 13",
+        "role": "Brand Platform, Visual Identity & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov · Lisbon, Portugal"
+      }
+    ]
+  },
+  {
+    "id": "client-3",
+    "number": "04",
+    "section": "clients",
+    "slug": "9mice",
+    "client": "9mice Afterparty",
+    "year": "2024",
+    "category": "Art Direction & Key Visual",
+    "role": "Art Direction, Key Visuals & Poster Design",
+    "credits": "Semyon Shvetsov",
+    "summary": "Key visuals and event poster system for the official 9mice afterparty.",
+    "challenge": "Create an immediate, high-impact visual announcement aligned with 9mice’s dark, experimental VIPERR aesthetic while staying legible across digital channels and print posters.",
+    "approach": "Art-directed a stark monochromatic visual series combining distressed photography, metallic textures, and sharp typographic framing tailored for social feeds and venue screens.",
+    "outcome": "Produced a set of event key visuals and promotional posters rolled out across artist and promoter channels.",
+    "slots": [
+      {
+        "id": "9mice-s1",
+        "kind": "image",
+        "src": "media/thumb/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "fullSrc": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "alt": "9mice Afterparty — visual 1",
+        "position": 1
+      },
+      {
+        "id": "9mice-s2",
+        "kind": "image",
+        "src": "media/thumb/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "fullSrc": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "alt": "9mice Afterparty — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "9mice-sl1",
+        "kind": "image",
+        "src": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "alt": "9mice Afterparty — slide 1",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "9mice-sl2",
+        "kind": "image",
+        "src": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "alt": "9mice Afterparty — slide 2",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "9mice-sl3",
+        "kind": "image",
+        "src": "media/full/1ozrI3Faqm8113RFdpQUcLZQI.webp",
+        "alt": "9mice Afterparty — slide 3",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-4",
+    "number": "05",
+    "section": "clients",
+    "slug": "fakshiza",
+    "client": "@факшиза",
+    "year": "2025",
+    "category": "Art Direction & Key Visual",
+    "location": "Moscow & Saint Petersburg",
+    "role": "Art Direction & Analog Key Visual",
+    "credits": "Semyon Shvetsov · Fleek Media",
+    "summary": "Handcrafted physical collage key visual for underground artist @факшиза’s solo shows in Saint Petersburg (CULT) and Moscow (Dex).",
+    "challenge": "Stand out from glossy digital concert posters while capturing the raw, unfiltered energy of the artist’s live sound.",
+    "approach": "Assembled the artwork entirely by hand before scanning — pairing cut-out paper lettering, chalk drawings on black stock, taped framing, and direct-flash portraiture.",
+    "outcome": "Delivered the primary key visual used to promote both solo dates in Saint Petersburg and Moscow.",
+    "slots": [
+      {
+        "id": "fakshiza-s1",
+        "kind": "image",
+        "src": "media/thumb/fakshiza_01.webp",
+        "fullSrc": "media/full/fakshiza_01.webp",
+        "alt": "@факшиза — handcrafted analog key visual",
+        "position": 1
+      }
+    ],
+    "slides": [
+      {
+        "id": "fakshiza-sl1",
+        "kind": "image",
+        "src": "media/full/fakshiza_01.webp",
+        "alt": "@факшиза — handcrafted analog key visual",
+        "role": "Art Direction & Analog Key Visual",
+        "credits": "Semyon Shvetsov · Fleek Media"
+      }
+    ]
+  },
+  {
+    "id": "client-6",
+    "number": "06",
+    "section": "clients",
+    "slug": "demix-x-aytlo",
+    "client": "Demix × Outlaw",
+    "year": "2025",
+    "category": "Visual Communication",
+    "role": "Visual Communication & Key Visuals",
+    "credits": "Semyon Shvetsov",
+    "summary": "Visual communication system and campaign key visuals for the Demix × Outlaw collaboration.",
+    "challenge": "Bridge a mass-market sportswear brand (Demix) and an independent streetwear label (Outlaw) within a single cohesive visual narrative.",
+    "approach": "Developed graphic layouts, campaign typography, and key visual compositions that balance technical athletic clarity with Outlaw’s subcultural edge.",
+    "outcome": "Delivered a suite of launch key visuals and communication assets for digital and retail rollout.",
+    "slots": [
+      {
+        "id": "demix-x-aytlo-s1",
+        "kind": "image",
+        "src": "media/thumb/PLK27lk25nedMzuFopexRzf2bNE.webp",
+        "fullSrc": "media/full/PLK27lk25nedMzuFopexRzf2bNE.webp",
+        "alt": "Demix × Outlaw — visual 1",
+        "position": 1
+      },
+      {
+        "id": "demix-x-aytlo-s2",
+        "kind": "image",
+        "src": "media/thumb/45WC9r0hm766ow49omjBlquIQ.webp",
+        "fullSrc": "media/full/45WC9r0hm766ow49omjBlquIQ.webp",
+        "alt": "Demix × Outlaw — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "demix-x-aytlo-sl1",
+        "kind": "image",
+        "src": "media/full/PLK27lk25nedMzuFopexRzf2bNE.webp",
+        "alt": "Demix × Outlaw — slide 1",
+        "role": "Visual Communication & Key Visuals",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "demix-x-aytlo-sl2",
+        "kind": "image",
+        "src": "media/full/45WC9r0hm766ow49omjBlquIQ.webp",
+        "alt": "Demix × Outlaw — slide 2",
+        "role": "Visual Communication & Key Visuals",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "demix-x-aytlo-sl3",
+        "kind": "image",
+        "src": "media/full/WzGKVYV0Bls6nOeUc51TgNZGrqM.webp",
+        "alt": "Demix × Outlaw — slide 3",
+        "role": "Visual Communication & Key Visuals",
+        "credits": "Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-7",
+    "number": "07",
+    "section": "clients",
+    "slug": "void",
+    "client": "VOID",
+    "year": "2024",
+    "category": "Brand Identity & Art Direction",
+    "location": "Moscow",
+    "role": "Brand Platform, Visual Identity & Production",
+    "credits": "Music Festival · Moscow",
+    "summary": "Brand platform and full visual identity for VOID, a multi-genre Moscow music and performance festival.",
+    "challenge": "Unite clashing musical genres, installations, and live performances under one recognizable festival identity without locking it into a single scene.",
+    "approach": "Built the identity around the concept of erasing genre boundaries — pairing fluid graphic forms, bold industrial typography, and modular layouts adaptable to posters, wayfinding, wristbands, and stage screens.",
+    "outcome": "Delivered a full festival identity system and production-ready assets covering print, merch, digital, and venue environments.",
+    "slots": [
+      {
+        "id": "void-s1",
+        "kind": "image",
+        "src": "media/thumb/SRxK8L7M7FoScWNF8xXROykZc.webp",
+        "fullSrc": "media/full/SRxK8L7M7FoScWNF8xXROykZc.webp",
+        "alt": "VOID — visual 1",
+        "position": 1
+      },
+      {
+        "id": "void-s2",
+        "kind": "image",
+        "src": "media/thumb/w2StFmS9WLrVrUMOlJXmpsjguE.webp",
+        "fullSrc": "media/full/w2StFmS9WLrVrUMOlJXmpsjguE.webp",
+        "alt": "VOID — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "void-sl1",
+        "kind": "image",
+        "src": "media/full/SRxK8L7M7FoScWNF8xXROykZc.webp",
+        "alt": "VOID — slide 1",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl2",
+        "kind": "image",
+        "src": "media/full/w2StFmS9WLrVrUMOlJXmpsjguE.webp",
+        "alt": "VOID — slide 2",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl3",
+        "kind": "image",
+        "src": "media/full/tuTAjKuddCY7xgM63oGAPrHWsbk.webp",
+        "alt": "VOID — slide 3",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl4",
+        "kind": "image",
+        "src": "media/full/tQWp8diYbH664U0ZZ5uSe52NY.webp",
+        "alt": "VOID — slide 4",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl5",
+        "kind": "image",
+        "src": "media/full/mdKULDkzFvkiqIzln1BHtoNHhh4.webp",
+        "alt": "VOID — slide 5",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl6",
+        "kind": "image",
+        "src": "media/full/M6eILbTXt0xutkH96yxR3InjH3w.webp",
+        "alt": "VOID — slide 6",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl7",
+        "kind": "image",
+        "src": "media/full/ddCSe0TA0UvuDBhJCkN4zswuxo.webp",
+        "alt": "VOID — slide 7",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl8",
+        "kind": "image",
+        "src": "media/full/5r5sPkywhxb7Sco5RoOlbcUgU.webp",
+        "alt": "VOID — slide 8",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl9",
+        "kind": "image",
+        "src": "media/full/VsNT5tMxkQR79iJdSXSU9dz9tsQ.webp",
+        "alt": "VOID — slide 9",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl10",
+        "kind": "image",
+        "src": "media/full/WNnYtQAoRFpfXjHSDqVsHZ2Aqc.webp",
+        "alt": "VOID — slide 10",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl11",
+        "kind": "image",
+        "src": "media/full/OQdVim2tJ7udwc5zqlb9sCXs6c.webp",
+        "alt": "VOID — slide 11",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      },
+      {
+        "id": "void-sl12",
+        "kind": "image",
+        "src": "media/full/sELOJXA3mMuknZ6ahsXIs9awag.webp",
+        "alt": "VOID — slide 12",
+        "role": "Brand Platform, Visual Identity & Production",
+        "credits": "Music Festival · Moscow"
+      }
+    ]
+  },
+  {
+    "id": "client-8",
+    "number": "08",
+    "section": "clients",
+    "slug": "aperol",
+    "client": "Aperol",
+    "year": "2024",
+    "category": "Brand Activation",
+    "role": "Brand Activation & Environmental Design",
+    "credits": "PR Activations & Objects",
+    "summary": "Visual assets, branded objects, and environmental design for Aperol PR activations.",
+    "challenge": "Extend Aperol’s recognizable brand guidelines into physical event spaces and PR touchpoints while keeping every element fresh and photogenic.",
+    "approach": "Designed spatial graphics, branded objects, signage, and promotional print materials calibrated to the brand’s signature orange palette and summer hospitality tone.",
+    "outcome": "Produced print- and fabrication-ready layouts for physical installations, event merchandise, and PR kits across multiple activations.",
+    "slots": [
+      {
+        "id": "aperol-s1",
+        "kind": "image",
+        "src": "media/thumb/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "fullSrc": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "alt": "Aperol — visual 1",
+        "position": 1
+      },
+      {
+        "id": "aperol-s2",
+        "kind": "image",
+        "src": "media/thumb/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "fullSrc": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "alt": "Aperol — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "aperol-sl1",
+        "kind": "image",
+        "src": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "alt": "Aperol — slide 1",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl2",
+        "kind": "image",
+        "src": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "alt": "Aperol — slide 2",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl3",
+        "kind": "image",
+        "src": "media/full/A291h6Lrq6FsYpSiKGFnJguvSg.webp",
+        "alt": "Aperol — slide 3",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl4",
+        "kind": "image",
+        "src": "media/full/2CJ1G7ktXw8LjwCIIDvBmFsNvI.webp",
+        "alt": "Aperol — slide 4",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl5",
+        "kind": "image",
+        "src": "media/full/OCwwUoSsTyZSu8qYvJUbh6zJZE.webp",
+        "alt": "Aperol — slide 5",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl6",
+        "kind": "image",
+        "src": "media/full/cqDaSwdmczzTwr0iDHBfjmYBWWQ.webp",
+        "alt": "Aperol — slide 6",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl7",
+        "kind": "image",
+        "src": "media/full/l2DqnaR4YQ2eHneGqBEPnnnRIk.webp",
+        "alt": "Aperol — slide 7",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      }
+    ]
+  },
+  {
+    "id": "client-9",
+    "number": "09",
+    "section": "clients",
+    "slug": "natura-siberica",
+    "client": "Natura Siberica",
+    "year": "2024",
+    "category": "Packaging Design",
+    "role": "Packaging Concept, Visualization & Prepress",
+    "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva",
+    "summary": "Packaging design, visual concepts, and print prepress for released and conceptual product lines at Natura Siberica.",
+    "challenge": "Develop shelf-distinctive cosmetics packaging that communicates natural Siberian ingredients while meeting strict retail hierarchy and industrial printing constraints.",
+    "approach": "Created packaging architecture, graphic systems, and realistic visualizations alongside thorough technical prepress — managing foil stamping, embossing, die-cuts, and color separation.",
+    "outcome": "Delivered production-ready packaging suites and conceptual lineups engineered for high-volume print manufacturing.",
+    "slots": [
+      {
+        "id": "natura-siberica-s1",
+        "kind": "image",
+        "src": "media/thumb/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "fullSrc": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "alt": "Natura Siberica — visual 1",
+        "position": 1
+      },
+      {
+        "id": "natura-siberica-s2",
+        "kind": "image",
+        "src": "media/thumb/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "fullSrc": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "alt": "Natura Siberica — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "natura-siberica-sl1",
+        "kind": "image",
+        "src": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "alt": "Natura Siberica — slide 1",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl2",
+        "kind": "image",
+        "src": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "alt": "Natura Siberica — slide 2",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl3",
+        "kind": "image",
+        "src": "media/full/yrD1rG6XRyo6xVKyhBZmbMVTCwo.webp",
+        "alt": "Natura Siberica — slide 3",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl4",
+        "kind": "image",
+        "src": "media/full/aMydGSb6D324jTefSLaAXB1nA.webp",
+        "alt": "Natura Siberica — slide 4",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl5",
+        "kind": "image",
+        "src": "media/full/0eHgoaBK9IBeo5WLMNGnkzhJfY.webp",
+        "alt": "Natura Siberica — slide 5",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl6",
+        "kind": "image",
+        "src": "media/full/p2TGOqDa7NYN77EyvaRUA7CeXs.webp",
+        "alt": "Natura Siberica — slide 6",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl7",
+        "kind": "image",
+        "src": "media/full/yQD9Su6pXA04PsBLy5DjGhyYCc.webp",
+        "alt": "Natura Siberica — slide 7",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl8",
+        "kind": "image",
+        "src": "media/full/yAVb2QZ0GD6U5SoMXvyLZLd49g.webp",
+        "alt": "Natura Siberica — slide 8",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl9",
+        "kind": "image",
+        "src": "media/full/6tVtjWLxfFeDSevjoVS2Yy6YfKU.webp",
+        "alt": "Natura Siberica — slide 9",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl10",
+        "kind": "image",
+        "src": "media/full/2cTEMneK93dWWPLzidzPapNo.webp",
+        "alt": "Natura Siberica — slide 10",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl11",
+        "kind": "image",
+        "src": "media/full/t1ROS4OXZzNiKxKhAjWeQtbGgM.webp",
+        "alt": "Natura Siberica — slide 11",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl12",
+        "kind": "image",
+        "src": "media/full/tkmNjnIJe6KUQhWOSP4R6DOGrkw.webp",
+        "alt": "Natura Siberica — slide 12",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      }
+    ]
+  },
+  {
+    "id": "client-11",
+    "number": "10",
+    "section": "clients",
+    "slug": "glofi",
+    "client": "Glofi",
+    "year": "2024",
+    "category": "Visual Identity",
+    "role": "Brand Identity & Visual System",
+    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+    "summary": "Visual identity for Glofi, an AI-powered platform helping brands, agencies, and startups develop and ship creative concepts.",
+    "challenge": "Differentiate an AI creative platform in a crowded tech market saturated with generic gradients and sci-fi clichés.",
+    "approach": "Anchored the identity in the metaphor of a \"space of ideas\" — using focused beams of light, crisp Swiss-inspired typography, and stark contrast across digital collateral.",
+    "outcome": "Delivered a flexible identity system spanning logo, light-based graphic language, motion guidelines, and digital touchpoints.",
+    "slots": [
+      {
+        "id": "glofi-s1",
+        "kind": "video",
+        "src": "media/video/lBuM5Ah1pGI4GB7uBDvGVjig2zM.mp4",
+        "fullSrc": "media/full/6V4gWyR0X2IP4mwfHQCvIDNJaao.webp",
+        "alt": "Glofi — visual 1",
+        "position": 1,
+        "poster": "media/poster/lBuM5Ah1pGI4GB7uBDvGVjig2zM.webp"
+      },
+      {
+        "id": "glofi-s2",
+        "kind": "image",
+        "src": "media/thumb/6V4gWyR0X2IP4mwfHQCvIDNJaao.webp",
+        "fullSrc": "media/full/6V4gWyR0X2IP4mwfHQCvIDNJaao.webp",
+        "alt": "Glofi — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "glofi-sl1",
+        "kind": "video",
+        "src": "media/video/lBuM5Ah1pGI4GB7uBDvGVjig2zM.mp4",
+        "alt": "Glofi — slide 1",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+        "poster": "media/poster/lBuM5Ah1pGI4GB7uBDvGVjig2zM.webp"
+      },
+      {
+        "id": "glofi-sl2",
+        "kind": "image",
+        "src": "media/full/6V4gWyR0X2IP4mwfHQCvIDNJaao.webp",
+        "alt": "Glofi — slide 2",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl3",
+        "kind": "image",
+        "src": "media/full/PKfVggObweFPjEuvx21aUr4IDU.webp",
+        "alt": "Glofi — slide 3",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl4",
+        "kind": "image",
+        "src": "media/full/YBcjJL3a6cUQRveZbyFUkosMFKE.webp",
+        "alt": "Glofi — slide 4",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl5",
+        "kind": "image",
+        "src": "media/full/Oj3qT9sopUsaHEQyLeTL35s2dQ.webp",
+        "alt": "Glofi — slide 5",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl6",
+        "kind": "image",
+        "src": "media/full/2YITc3SpewT0dL5LFW1T1ZIXeB8.webp",
+        "alt": "Glofi — slide 6",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl7",
+        "kind": "image",
+        "src": "media/full/mLUEOY043XeZrKsWxBimPUlqlU.webp",
+        "alt": "Glofi — slide 7",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl8",
+        "kind": "image",
+        "src": "media/full/scn96dlJsCxGHnVD2neErxR7Mg.webp",
+        "alt": "Glofi — slide 8",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl9",
+        "kind": "image",
+        "src": "media/full/OnvqLQuK3a3PK4SVWQa48hnTYk.webp",
+        "alt": "Glofi — slide 9",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl10",
+        "kind": "image",
+        "src": "media/full/VkI5DV1z2waEqbdhIk3SWVcg8h8.webp",
+        "alt": "Glofi — slide 10",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl11",
+        "kind": "image",
+        "src": "media/full/Eg1J80dufJMXZKiJmlZety2GFs.webp",
+        "alt": "Glofi — slide 11",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl12",
+        "kind": "image",
+        "src": "media/full/Xhe5Qvbu524GJMzWkPsyaohYlT0.webp",
+        "alt": "Glofi — slide 12",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "glofi-sl13",
+        "kind": "image",
+        "src": "media/full/EFaqVEkn1ng9aaZF1CIZ1L1rpBg.webp",
+        "alt": "Glofi — slide 13",
+        "role": "Brand Identity for AI Platform",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-12",
+    "number": "11",
+    "section": "clients",
+    "slug": "4",
+    "client": "4 (MV)",
+    "year": "2025",
+    "category": "Music Video",
+    "role": "Mixed Media, AI Direction & Video Editing",
+    "credits": "Dir: @benjamingotbenz · Edit & AI: @lovdeluxe_ · Prod: @unknwn.user296765771",
+    "summary": "Mixed-media and AI-assisted music video for BenjaminGotBenz’s single \"4\" from the album gits4: Flower of Life.",
+    "challenge": "Translate internet-era nostalgia and high-density pacing into a coherent visual rhythm that elevates the track rather than feeling random.",
+    "approach": "Combined live-action footage, rapid editorial montage, analog textures, and custom AI-generated transitions into a unified mixed-media post-production workflow.",
+    "outcome": "Edited and co-directed AI visual sequences for the official music video release and accompanying promo stills.",
+    "slots": [
+      {
+        "id": "4-s1",
+        "kind": "video",
+        "src": "media/video/neafI9Wo3YwQfwliIm7SNgdasU.mp4",
+        "fullSrc": "media/full/kFime9bbPngJX9rKBb84EtEIM.webp",
+        "alt": "4 (MV) — visual 1",
+        "position": 1,
+        "poster": "media/poster/neafI9Wo3YwQfwliIm7SNgdasU.webp"
+      },
+      {
+        "id": "4-s2",
+        "kind": "image",
+        "src": "media/thumb/kFime9bbPngJX9rKBb84EtEIM.webp",
+        "fullSrc": "media/full/kFime9bbPngJX9rKBb84EtEIM.webp",
+        "alt": "4 (MV) — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "4-sl1",
+        "kind": "video",
+        "src": "media/video/neafI9Wo3YwQfwliIm7SNgdasU.mp4",
+        "alt": "4 (MV) — slide 1",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_",
+        "poster": "media/poster/neafI9Wo3YwQfwliIm7SNgdasU.webp"
+      },
+      {
+        "id": "4-sl2",
+        "kind": "image",
+        "src": "media/full/kFime9bbPngJX9rKBb84EtEIM.webp",
+        "alt": "4 (MV) — slide 2",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl3",
+        "kind": "image",
+        "src": "media/full/jGp1GUMrn4W3B4rZwM2nFyKa4tk.webp",
+        "alt": "4 (MV) — slide 3",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl4",
+        "kind": "image",
+        "src": "media/full/qkHv8Y5pxZvvPlrFeoC3SYclYWE.webp",
+        "alt": "4 (MV) — slide 4",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl5",
+        "kind": "image",
+        "src": "media/full/omYmtGdsSRt2LtFZQRJruljWk.webp",
+        "alt": "4 (MV) — slide 5",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl6",
+        "kind": "image",
+        "src": "media/full/mYUQ4LtregXOeEhzRreNpxCDBVc.webp",
+        "alt": "4 (MV) — slide 6",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl7",
+        "kind": "image",
+        "src": "media/full/NmShHLUgfJcLFNE4RssGmKLx0k.webp",
+        "alt": "4 (MV) — slide 7",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl8",
+        "kind": "image",
+        "src": "media/full/w2UtMnQy8C7icp12v0L3PTfVY.webp",
+        "alt": "4 (MV) — slide 8",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl9",
+        "kind": "image",
+        "src": "media/full/SYCCMH8DYHnZBBJQMhHQRq0xCbA.webp",
+        "alt": "4 (MV) — slide 9",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl10",
+        "kind": "image",
+        "src": "media/full/myJPDgHibHIfRBdj79zrhdWKQ4.webp",
+        "alt": "4 (MV) — slide 10",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl11",
+        "kind": "image",
+        "src": "media/full/YcCfpaQDWSqLPasz9tYUmrRYEk.webp",
+        "alt": "4 (MV) — slide 11",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl12",
+        "kind": "image",
+        "src": "media/full/yyMLhe7YNmNCrrCFPVRgEKdOflk.webp",
+        "alt": "4 (MV) — slide 12",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      },
+      {
+        "id": "4-sl13",
+        "kind": "image",
+        "src": "media/full/oR3XsTM6L7o7ZBxANFvSpgrrHE.webp",
+        "alt": "4 (MV) — slide 13",
+        "role": "Mixed Media, AI & Video Editing",
+        "credits": "BenjaminGotBenz, Хестон · Edit & AI: @lovdeluxe_"
+      }
+    ]
+  },
+  {
+    "id": "client-13",
+    "number": "12",
+    "section": "clients",
+    "slug": "zavernite",
+    "client": "Zavernite",
+    "year": "2024",
+    "category": "Rebranding",
+    "role": "Brand Platform & Visual Identity Rebranding",
+    "credits": "Street Food Café Chain Rebranding",
+    "summary": "Complete brand platform refresh and visual identity redesign for the street-food café chain \"Zavernite!\".",
+    "challenge": "The previous identity had fragmented meanings, and the name \"Zavernite!\" (\"Wrap it up / Drop by\") did not land as a direct call to action at fast-paced street-level touchpoints.",
+    "approach": "Reframed the brand positioning around speed, warmth, and direct action — rebuilding the logotype, color palette, packaging, menu boards, and storefront graphics for instant readability.",
+    "outcome": "Delivered a cohesive rebranding system applied across packaging, café interiors, signage, and digital communications.",
+    "slots": [
+      {
+        "id": "zavernite-s1",
+        "kind": "image",
+        "src": "media/thumb/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "fullSrc": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "alt": "Zavernite — visual 1",
+        "position": 1
+      },
+      {
+        "id": "zavernite-s2",
+        "kind": "image",
+        "src": "media/thumb/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "fullSrc": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "alt": "Zavernite — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "zavernite-sl1",
+        "kind": "image",
+        "src": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "alt": "Zavernite — slide 1",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl2",
+        "kind": "image",
+        "src": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "alt": "Zavernite — slide 2",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl3",
+        "kind": "image",
+        "src": "media/full/1NVD1IcspKgqbEgPTBsy3e0nLb0.webp",
+        "alt": "Zavernite — slide 3",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl4",
+        "kind": "image",
+        "src": "media/full/1QVIotrAqAhKsCAMQz4DwVrNk1Y.webp",
+        "alt": "Zavernite — slide 4",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl5",
+        "kind": "image",
+        "src": "media/full/Akw87Xq4D7kgQ5lxO29Z7WUA8.webp",
+        "alt": "Zavernite — slide 5",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl6",
+        "kind": "image",
+        "src": "media/full/vJbNhJi3VqUentpgTkOCj1JCPzk.webp",
+        "alt": "Zavernite — slide 6",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl7",
+        "kind": "image",
+        "src": "media/full/LNCRNrQkHsHPRyQwYpX30CCb9U.webp",
+        "alt": "Zavernite — slide 7",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl8",
+        "kind": "image",
+        "src": "media/full/A7NlnnPN6eaGdQI7XKEXKxPq5c.webp",
+        "alt": "Zavernite — slide 8",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl9",
+        "kind": "image",
+        "src": "media/full/eFQhqsv0orS4GPlfZsyHM5fAlA.webp",
+        "alt": "Zavernite — slide 9",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl10",
+        "kind": "image",
+        "src": "media/full/9u9K67Q0nYZgrZOIDci0Kaw1vg0.webp",
+        "alt": "Zavernite — slide 10",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl11",
+        "kind": "image",
+        "src": "media/full/48qGmEVbfoLW2ijteyI8Bj4V8Sk.webp",
+        "alt": "Zavernite — slide 11",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl12",
+        "kind": "image",
+        "src": "media/full/dOwrTiSO1G81dFScyfibbum3hzc.webp",
+        "alt": "Zavernite — slide 12",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      }
+    ]
+  },
+  {
+    "id": "client-15",
+    "number": "13",
+    "section": "clients",
+    "slug": "nn-creative",
+    "client": "NN Creative",
+    "year": "2024",
+    "category": "Visual Identity",
+    "location": "Nizhny Novgorod",
+    "role": "Visual Identity & System Design",
+    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+    "summary": "Visual identity for the Nizhny Novgorod Creative Industries Competition, a regional platform supporting local cultural and craft initiatives.",
+    "challenge": "Build an institutional identity that feels energetic and contemporary to independent creators while remaining credible for regional cultural bodies.",
+    "approach": "Created a modular geometric graphic language inspired by regional craft traditions, paired with structured grid typography that scales cleanly from posters to certificates and digital banners.",
+    "outcome": "Delivered a complete competition identity covering event graphics, social templates, printed materials, and merchandise.",
+    "slots": [
+      {
+        "id": "nn-creative-s1",
+        "kind": "image",
+        "src": "media/thumb/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "fullSrc": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "alt": "NN Creative — visual 1",
+        "position": 1
+      },
+      {
+        "id": "nn-creative-s2",
+        "kind": "image",
+        "src": "media/thumb/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "fullSrc": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "alt": "NN Creative — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "nn-creative-sl1",
+        "kind": "image",
+        "src": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "alt": "NN Creative — slide 1",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl2",
+        "kind": "image",
+        "src": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "alt": "NN Creative — slide 2",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl3",
+        "kind": "image",
+        "src": "media/full/dAQmXwASffCASmiL87gB1328Jco.webp",
+        "alt": "NN Creative — slide 3",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl4",
+        "kind": "image",
+        "src": "media/full/myf0YlJiyb80baqWa46yu57BRSw.webp",
+        "alt": "NN Creative — slide 4",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl5",
+        "kind": "image",
+        "src": "media/full/FrKJdyLRRvy2aEhiwSKSu77EPDI.webp",
+        "alt": "NN Creative — slide 5",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl6",
+        "kind": "image",
+        "src": "media/full/HQSoHJDyilqG7ctNsu0gZUge6Y.webp",
+        "alt": "NN Creative — slide 6",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-19",
+    "number": "14",
+    "section": "clients",
+    "slug": "plgthg-na-svalke",
+    "client": "plgthg — na svalke",
+    "year": "2024",
+    "category": "Graphics",
+    "role": "Visual Direction & Graphics",
+    "credits": "Semyon Shvetsov",
+    "summary": "Visual direction and graphic artwork for the release \"na svalke\" by plgthg.",
+    "challenge": "Build a gritty, tactile visual world that mirrors the raw lo-fi texture of the music without over-polishing it.",
+    "approach": "Developed distressed photographic compositions, custom typographic treatments, and gritty print-inspired textures across cover and promo formats.",
+    "outcome": "Delivered release visuals and graphic assets tailored for streaming platforms and artist announcements.",
+    "slots": [
+      {
+        "id": "plgthg-na-svalke-s1",
+        "kind": "image",
+        "src": "media/thumb/oVlEMwk8Iwo9lafi0y31BqW6MSU.webp",
+        "fullSrc": "media/full/oVlEMwk8Iwo9lafi0y31BqW6MSU.webp",
+        "alt": "plgthg — na svalke — visual 1",
+        "position": 1
+      },
+      {
+        "id": "plgthg-na-svalke-s2",
+        "kind": "image",
+        "src": "media/thumb/EpNrAApimTMOk31vDF57ThCKCo.webp",
+        "fullSrc": "media/full/EpNrAApimTMOk31vDF57ThCKCo.webp",
+        "alt": "plgthg — na svalke — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "plgthg-na-svalke-sl1",
+        "kind": "image",
+        "src": "media/full/oVlEMwk8Iwo9lafi0y31BqW6MSU.webp",
+        "alt": "plgthg — na svalke — slide 1",
+        "role": "Visual Direction & Graphics",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "plgthg-na-svalke-sl2",
+        "kind": "image",
+        "src": "media/full/EpNrAApimTMOk31vDF57ThCKCo.webp",
+        "alt": "plgthg — na svalke — slide 2",
+        "role": "Visual Direction & Graphics",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "plgthg-na-svalke-sl3",
+        "kind": "image",
+        "src": "media/full/s0Y6CDWGGGo9mvILyfn1LoAVuo.webp",
+        "alt": "plgthg — na svalke — slide 3",
+        "role": "Visual Direction & Graphics",
+        "credits": "Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-20",
+    "number": "15",
+    "section": "clients",
+    "slug": "metasystem-promo",
+    "client": "Metasystem Promo",
+    "year": "2024",
+    "category": "Motion & Graphics",
+    "role": "Promo Visuals & Display Typography",
+    "credits": "Semyon Shvetsov",
+    "summary": "Promotional graphic visual and custom display typography created for Metasystem.",
+    "challenge": "Communicate a dense, systematic aesthetic in a single high-impact promo visual.",
+    "approach": "Designed custom structural display lettering and composed a stark, high-contrast layout emphasizing rhythm, density, and visual tension.",
+    "outcome": "Delivered the primary promotional artwork for digital campaign announcements.",
+    "slots": [
+      {
+        "id": "metasystem-promo-s1",
+        "kind": "image",
+        "src": "media/thumb/leofF9Ub48T1y1XUjiRmNCarMBw.webp",
+        "fullSrc": "media/full/leofF9Ub48T1y1XUjiRmNCarMBw.webp",
+        "alt": "Metasystem Promo — visual 1",
+        "position": 1
+      }
+    ],
+    "slides": [
+      {
+        "id": "metasystem-promo-sl1",
+        "kind": "image",
+        "src": "media/full/leofF9Ub48T1y1XUjiRmNCarMBw.webp",
+        "alt": "Metasystem Promo — slide 1",
+        "role": "Promo Visuals & Typeface Design",
+        "credits": "Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-5",
+    "number": "16",
+    "section": "archive",
+    "slug": "clothing-design-printmaking",
+    "client": "Clothing Design / Printmaking",
+    "year": "2025",
+    "category": "Clothing Design & Printmaking",
+    "role": "Apparel Graphics & Screen Printing",
+    "credits": "Semyon Shvetsov · CRYON, Mehanizm",
+    "summary": "Selected graphic apparel and screen-printed merchandise created for independent music projects and labels.",
+    "challenge": "Design wearable graphic pieces that translate bold studio typography onto heavy cotton without losing crispness in single-pass screen printing.",
+    "approach": "Developed custom typographic graphics calibrated for matte white screen-print ink on 210 g/m² 100% cotton blanks — including the CRYON \"Audio Tee\" and Mehanizm Merch editions.",
+    "outcome": "Produced print-ready separations and limited-run screen-printed apparel releases.",
+    "slots": [
+      {
+        "id": "clothing-s1",
+        "kind": "image",
+        "src": "media/thumb/clothing_cryon_audio.webp",
+        "fullSrc": "media/full/clothing_cryon_audio.webp",
+        "alt": "CRYON Audio Tee — screen-printed cotton T-shirt",
+        "position": 1
+      },
+      {
+        "id": "clothing-s2",
+        "kind": "image",
+        "src": "media/thumb/clothing_mehanizm.webp",
+        "fullSrc": "media/full/clothing_mehanizm.webp",
+        "alt": "Mehanizm Merch — screen-printed cotton T-shirt",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "clothing-sl1",
+        "kind": "image",
+        "src": "media/full/clothing_cryon_audio.webp",
+        "alt": "CRYON Audio Tee — screen-printed cotton T-shirt",
+        "role": "CRYON \"Audio Tee\" · Matte white screen print · 100% Cotton, 210 g/m²",
+        "credits": "Semyon Shvetsov · CRYON"
+      },
+      {
+        "id": "clothing-sl2",
+        "kind": "image",
+        "src": "media/full/clothing_mehanizm.webp",
+        "alt": "Mehanizm Merch — screen-printed cotton T-shirt",
+        "role": "Mehanizm Merch · Matte white screen print · 100% Cotton, 210 g/m²",
+        "credits": "Semyon Shvetsov · Mehanizm"
+      }
+    ]
+  },
+  {
+    "id": "client-10",
+    "number": "17",
+    "section": "archive",
+    "slug": "music-typography-research-book",
+    "client": "Music Typography",
+    "year": "2024",
+    "category": "Editorial Design",
+    "role": "Editorial Design & Visual Research",
+    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+    "summary": "Editorial visual research book examining how typography shapes emotional tone and identity in music posters.",
+    "challenge": "Organize a wide historical and contemporary archive of music poster typography into a readable, cohesive print publication.",
+    "approach": "Authored the visual taxonomy, multi-column editorial grid, typographic index, and pacing across spreads — balancing dense archival imagery with clean analytical commentary.",
+    "outcome": "Designed and produced a complete print-ready research book showcasing poster typography as a primary driver of musical identity.",
+    "slots": [
+      {
+        "id": "music-typography-research-book-s1",
+        "kind": "image",
+        "src": "media/thumb/iW6HK8ofJ0QCCXCNaWYvbIHthU.webp",
+        "fullSrc": "media/full/iW6HK8ofJ0QCCXCNaWYvbIHthU.webp",
+        "alt": "Music Typography — visual 1",
+        "position": 1
+      },
+      {
+        "id": "music-typography-research-book-s2",
+        "kind": "image",
+        "src": "media/thumb/mPVfqBQOx72Wn9MoSlz685ze81w.webp",
+        "fullSrc": "media/full/mPVfqBQOx72Wn9MoSlz685ze81w.webp",
+        "alt": "Music Typography — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "music-typography-research-book-sl1",
+        "kind": "image",
+        "src": "media/full/iW6HK8ofJ0QCCXCNaWYvbIHthU.webp",
+        "alt": "Music Typography — slide 1",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl2",
+        "kind": "image",
+        "src": "media/full/mPVfqBQOx72Wn9MoSlz685ze81w.webp",
+        "alt": "Music Typography — slide 2",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl3",
+        "kind": "image",
+        "src": "media/full/W8mbxtLcbdTK1VN5NoK9lxhovlI.webp",
+        "alt": "Music Typography — slide 3",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl4",
+        "kind": "image",
+        "src": "media/full/fpObAakgSaQvWC9TSm0fZDoDE.webp",
+        "alt": "Music Typography — slide 4",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl5",
+        "kind": "image",
+        "src": "media/full/RS40LOxFkmJu9recmmIpxlLf5Y.webp",
+        "alt": "Music Typography — slide 5",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl6",
+        "kind": "image",
+        "src": "media/full/HTroYnE19cRJyqr72lbcUex7g.webp",
+        "alt": "Music Typography — slide 6",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl7",
+        "kind": "image",
+        "src": "media/full/TKy1qeIIOll3uTFgX8Bvu1yos.webp",
+        "alt": "Music Typography — slide 7",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl8",
+        "kind": "image",
+        "src": "media/full/Jq3YRaVNzPTIipSjTjd32fLHDoE.webp",
+        "alt": "Music Typography — slide 8",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl9",
+        "kind": "image",
+        "src": "media/full/uzS6oG6g34MJ2v7XtXPj0fMkR4.webp",
+        "alt": "Music Typography — slide 9",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl10",
+        "kind": "image",
+        "src": "media/full/GXJc0FLdZTR0R9nwoynGcdJoHFw.webp",
+        "alt": "Music Typography — slide 10",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl11",
+        "kind": "image",
+        "src": "media/full/MmErtRY6v5E040qgDdMTmZYjOug.webp",
+        "alt": "Music Typography — slide 11",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "music-typography-research-book-sl12",
+        "kind": "image",
+        "src": "media/full/akiPXF1emPBvrUD8GCswP3AFnI.webp",
+        "alt": "Music Typography — slide 12",
+        "role": "Typography & Editorial Research Book",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-14",
+    "number": "18",
+    "section": "archive",
+    "slug": "modular",
+    "client": "Modular",
+    "year": "2024",
+    "category": "Typeface Design",
+    "role": "Typeface Design & Specimen",
+    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+    "summary": "Experimental display typeface inspired by the patching logic of modular synthesizers.",
+    "challenge": "Translate the mechanical connectivity and signal-routing structure of hardware modular synths into a functional, expressive display alphabet.",
+    "approach": "Constructed glyphs from repeatable geometric modules and patch-like joints, testing the typeface across kinetic posters, technical specimens, and high-contrast editorial layouts.",
+    "outcome": "Developed a modular display font system and visual specimen book ahead of public release.",
+    "slots": [
+      {
+        "id": "modular-s1",
+        "kind": "image",
+        "src": "media/thumb/N1OHA0IIuPbhqQaIxnKKvt35dY.webp",
+        "fullSrc": "media/full/N1OHA0IIuPbhqQaIxnKKvt35dY.webp",
+        "alt": "Modular — visual 1",
+        "position": 1
+      },
+      {
+        "id": "modular-s2",
+        "kind": "image",
+        "src": "media/thumb/QvwuGfauW6TkwaWQELPVbaQgL4.webp",
+        "fullSrc": "media/full/QvwuGfauW6TkwaWQELPVbaQgL4.webp",
+        "alt": "Modular — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "modular-sl1",
+        "kind": "image",
+        "src": "media/full/N1OHA0IIuPbhqQaIxnKKvt35dY.webp",
+        "alt": "Modular — slide 1",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl2",
+        "kind": "image",
+        "src": "media/full/QvwuGfauW6TkwaWQELPVbaQgL4.webp",
+        "alt": "Modular — slide 2",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl3",
+        "kind": "image",
+        "src": "media/full/XthAdjM0UCrQBG00OwoEHH7ro8.webp",
+        "alt": "Modular — slide 3",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl4",
+        "kind": "image",
+        "src": "media/full/X37yBIGGIAc5aLvndNozvVJ5k.webp",
+        "alt": "Modular — slide 4",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl5",
+        "kind": "image",
+        "src": "media/full/l6ZgWR6hNE1NMoepQfto91lABXU.webp",
+        "alt": "Modular — slide 5",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl6",
+        "kind": "image",
+        "src": "media/full/AgR1ntoLG8ija5r8AyZalhS1ZcE.webp",
+        "alt": "Modular — slide 6",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "modular-sl7",
+        "kind": "image",
+        "src": "media/full/NukXDSWSEtGPcNhDW5w0rMah4.webp",
+        "alt": "Modular — slide 7",
+        "role": "Modular Typeface & Lettering",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-16",
+    "number": "19",
+    "section": "archive",
+    "slug": "bariers",
+    "client": "Bariers",
+    "year": "2024",
+    "category": "AI Visual Direction",
+    "role": "AI Art Direction & Visual Study",
+    "credits": "Self Project · Semyon Shvetsov",
+    "summary": "Self-initiated AI art direction series exploring spatial tension, architectural barriers, and synthetic photography.",
+    "challenge": "Push generative image workflows beyond random outputs to maintain strict lighting, framing, and tonal consistency across a cohesive editorial series.",
+    "approach": "Developed controlled prompt systems, iterative visual curation, and post-processing color grading to establish a unified photographic atmosphere.",
+    "outcome": "Produced a curated 5-frame editorial series demonstrating art-directed AI production workflows.",
+    "slots": [
+      {
+        "id": "bariers-s1",
+        "kind": "image",
+        "src": "media/thumb/lPNEL5VGb5VmN0GaForZkh2TxnA.webp",
+        "fullSrc": "media/full/lPNEL5VGb5VmN0GaForZkh2TxnA.webp",
+        "alt": "Bariers — visual 1",
+        "position": 1
+      },
+      {
+        "id": "bariers-s2",
+        "kind": "image",
+        "src": "media/thumb/rOaBVqpAhWDvUbCTUblKLrHHf8.webp",
+        "fullSrc": "media/full/rOaBVqpAhWDvUbCTUblKLrHHf8.webp",
+        "alt": "Bariers — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "bariers-sl1",
+        "kind": "image",
+        "src": "media/full/lPNEL5VGb5VmN0GaForZkh2TxnA.webp",
+        "alt": "Bariers — slide 1",
+        "role": "Self Project — AI-Generated Visual Study",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "bariers-sl2",
+        "kind": "image",
+        "src": "media/full/rOaBVqpAhWDvUbCTUblKLrHHf8.webp",
+        "alt": "Bariers — slide 2",
+        "role": "Self Project — AI-Generated Visual Study",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "bariers-sl3",
+        "kind": "image",
+        "src": "media/full/D887oOYNyalnws0ydAVumVVJlk.webp",
+        "alt": "Bariers — slide 3",
+        "role": "Self Project — AI-Generated Visual Study",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "bariers-sl4",
+        "kind": "image",
+        "src": "media/full/dpAs0coSna6HWJ8xKb9bAL22M.webp",
+        "alt": "Bariers — slide 4",
+        "role": "Self Project — AI-Generated Visual Study",
+        "credits": "Semyon Shvetsov"
+      },
+      {
+        "id": "bariers-sl5",
+        "kind": "image",
+        "src": "media/full/47UsvTDjYH1DdGQy5Hko0IQ7B0.webp",
+        "alt": "Bariers — slide 5",
+        "role": "Self Project — AI-Generated Visual Study",
+        "credits": "Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-17",
+    "number": "20",
+    "section": "archive",
+    "slug": "posters-flyers",
+    "client": "Posters & Flyers",
+    "year": "2024",
+    "category": "Graphic Design",
+    "role": "Poster Design & Event Typography",
+    "credits": "Selected Works · Semyon Shvetsov",
+    "summary": "Selected posters and event flyers designed for independent concerts, club nights, and underground venues including Factory 3.",
+    "challenge": "Deliver fast-turnaround event graphics that hold attention both in crowded urban streets and compressed mobile feeds.",
+    "approach": "Combined expressive display typography, layered photography, and high-contrast grids tailored to each event’s sonic identity.",
+    "outcome": "A recurring archive of commissioned posters and digital flyers across independent music venues.",
+    "slots": [
+      {
+        "id": "posters-flyers-s-mainstaff",
+        "kind": "image",
+        "src": "media/thumb/posters_mainstaff.webp",
+        "fullSrc": "media/full/posters_mainstaff.webp",
+        "alt": "MAIN STAFF — Factory 3 poster",
+        "position": 1
+      },
+      {
+        "id": "posters-flyers-s1",
+        "kind": "image",
+        "src": "media/thumb/VUZgDhPOCzteegtluBxIqaN7hg.webp",
+        "fullSrc": "media/full/VUZgDhPOCzteegtluBxIqaN7hg.webp",
+        "alt": "Posters & Flyers — visual 1",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "posters-flyers-mainstaff",
+        "kind": "image",
+        "src": "media/full/posters_mainstaff.webp",
+        "alt": "MAIN STAFF — Factory 3 poster",
+        "role": "Poster & Flyer Design",
+        "credits": "Semyon Shvetsov · Factory 3"
+      },
+      {
+        "id": "posters-flyers-sl1",
+        "kind": "image",
+        "src": "media/full/VUZgDhPOCzteegtluBxIqaN7hg.webp",
+        "alt": "Posters & Flyers — slide 1",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl2",
+        "kind": "image",
+        "src": "media/full/StAg5sufhBSJL8MYaqPBIgPMUEg.webp",
+        "alt": "Posters & Flyers — slide 2",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl3",
+        "kind": "image",
+        "src": "media/full/3dEvn93cBSaz4Rao7Fzwms2S6jg.webp",
+        "alt": "Posters & Flyers — slide 3",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl4",
+        "kind": "image",
+        "src": "media/full/dc6mruojODN3Z5ApFhvrlJkWI.webp",
+        "alt": "Posters & Flyers — slide 4",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl5",
+        "kind": "image",
+        "src": "media/full/DoWNpWbgprabT1NnxkeiCwJWK0.webp",
+        "alt": "Posters & Flyers — slide 5",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl6",
+        "kind": "image",
+        "src": "media/full/vbSsH9NqaKgaDTaYxRlcIPtvmgU.webp",
+        "alt": "Posters & Flyers — slide 6",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "posters-flyers-sl7",
+        "kind": "image",
+        "src": "media/full/BlwG8dvZp1SvBdxUGQ4OxbCzzhA.webp",
+        "alt": "Posters & Flyers — slide 7",
+        "role": "Posters & Music Event Flyers",
+        "credits": "Selected Works · Semyon Shvetsov"
+      }
+    ]
+  },
+  {
+    "id": "client-18",
+    "number": "21",
+    "section": "archive",
+    "slug": "music-covers",
+    "client": "Music Covers",
+    "year": "2024",
+    "category": "Art Direction",
+    "role": "Album & Single Cover Art Direction",
+    "credits": "Selected Works · Semyon Shvetsov",
+    "summary": "Selected album and single cover artworks created for independent recording artists.",
+    "challenge": "Distill each release’s mood into a square visual emblem that reads immediately at tiny streaming-thumbnail scale while rewarding closer inspection.",
+    "approach": "Art-directed photographic, typographic, and mixed-media cover concepts tailored individually to each artist’s sonic direction.",
+    "outcome": "Delivered release-ready cover art systems deployed across major streaming platforms and social rollouts.",
+    "slots": [
+      {
+        "id": "music-covers-s1",
+        "kind": "image",
+        "src": "media/thumb/BG4EEBCGrPZMqfIyXtWjYIpMM.webp",
+        "fullSrc": "media/full/BG4EEBCGrPZMqfIyXtWjYIpMM.webp",
+        "alt": "Music Covers — visual 1",
+        "position": 1
+      },
+      {
+        "id": "music-covers-s2",
+        "kind": "image",
+        "src": "media/thumb/J06APDgdjnwu4KDZsCnSOjQrm0.webp",
+        "fullSrc": "media/full/J06APDgdjnwu4KDZsCnSOjQrm0.webp",
+        "alt": "Music Covers — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "music-covers-sl1",
+        "kind": "image",
+        "src": "media/full/BG4EEBCGrPZMqfIyXtWjYIpMM.webp",
+        "alt": "Music Covers — slide 1",
+        "role": "Album & Single Cover Artwork",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "music-covers-sl2",
+        "kind": "image",
+        "src": "media/full/J06APDgdjnwu4KDZsCnSOjQrm0.webp",
+        "alt": "Music Covers — slide 2",
+        "role": "Album & Single Cover Artwork",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "music-covers-sl3",
+        "kind": "image",
+        "src": "media/full/pgHrSKPhzmLF5HeaEemCBAt4m0.webp",
+        "alt": "Music Covers — slide 3",
+        "role": "Album & Single Cover Artwork",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "music-covers-sl4",
+        "kind": "image",
+        "src": "media/full/gnjnjJb8Av6SO8JKZZ0j3KZVsqw.webp",
+        "alt": "Music Covers — slide 4",
+        "role": "Album & Single Cover Artwork",
+        "credits": "Selected Works · Semyon Shvetsov"
+      },
+      {
+        "id": "music-covers-sl5",
+        "kind": "image",
+        "src": "media/full/gP3l3ZOl76JWb40ZLdV7wPpzc.webp",
+        "alt": "Music Covers — slide 5",
+        "role": "Album & Single Cover Artwork",
+        "credits": "Selected Works · Semyon Shvetsov"
+      }
+    ]
+  }
+]

@@ -1,37 +1,55 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { PROJECTS } from '../data/projects';
+import { ARCHIVE_PROJECTS, CLIENT_PROJECTS } from '../data/projects';
 import { SITE } from '../data/site';
+import { ContactCta } from './ContactCta';
 
 export function HeaderMobile() {
   const [open, setOpen] = useState(false);
-  const location = useLocation();
+  const { pathname } = useLocation();
 
   useEffect(() => {
     setOpen(false);
-  }, [location.pathname]);
+  }, [pathname]);
 
   useEffect(() => {
     if (!open) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false);
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
   }, [open]);
+
+  const normalizedPath = pathname.replace(/\/+$/, '') || '/';
+  const isDiaryActive = normalizedPath === '/visual-diary';
 
   return (
     <>
       <header className="header-mobile">
-        <Link to="/">[{SITE.name}]</Link>
-        <button
-          type="button"
-          aria-expanded={open}
-          aria-controls="mobile-nav-drawer"
-          onClick={() => setOpen(true)}
-        >
-          [MENU]
-        </button>
+        <Link to="/" className="header-mobile__brand">
+          {SITE.name}
+        </Link>
+        <div className="header-mobile__actions">
+          <a href={`mailto:${SITE.email}`} className="header-mobile__contact">
+            Contact
+          </a>
+          <button
+            type="button"
+            className="header-mobile__menu-btn"
+            aria-expanded={open}
+            aria-controls="mobile-nav-drawer"
+            onClick={() => setOpen(true)}
+          >
+            Menu
+          </button>
+        </div>
       </header>
 
       <div
@@ -40,17 +58,24 @@ export function HeaderMobile() {
         aria-hidden={!open}
       >
         <div className="mobile-drawer__top">
-          <Link to="/" onClick={() => setOpen(false)}>
-            [{SITE.name}]
+          <Link
+            to="/"
+            className="header-mobile__brand"
+            onClick={() => setOpen(false)}
+          >
+            {SITE.name}
           </Link>
-          <button type="button" onClick={() => setOpen(false)}>
-            [CLOSE]
+          <button
+            type="button"
+            className="header-mobile__menu-btn"
+            onClick={() => setOpen(false)}
+          >
+            Close
           </button>
         </div>
 
         <section className="mobile-drawer__section">
-          <p className="mobile-drawer__label">[INFO]</p>
-          <p>
+          <p className="mobile-drawer__bio">
             {SITE.bioLines.map((line, i) => (
               <span key={line}>
                 {line}
@@ -58,42 +83,60 @@ export function HeaderMobile() {
               </span>
             ))}
           </p>
+          <ContactCta variant="drawer" />
         </section>
 
         <section className="mobile-drawer__section">
-          <p className="mobile-drawer__label">[CLIENTS]</p>
+          <h2 className="mobile-drawer__label">Selected Clients</h2>
           <ul className="mobile-drawer__clients">
-            {PROJECTS.map((project) => (
-              <li key={project.id}>
-                <Link
-                  to={`/project/${project.slug}`}
-                  onClick={() => setOpen(false)}
-                >
-                  <span className="mobile-drawer__roman">{project.roman}</span>
-                  <span>{project.client}</span>
-                </Link>
-              </li>
-            ))}
+            {CLIENT_PROJECTS.map((project) => {
+              const to = `/project/${project.slug}`;
+              const isActive = normalizedPath === to;
+              return (
+                <li key={project.id}>
+                  <Link
+                    to={to}
+                    className={isActive ? 'is-active' : undefined}
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={() => setOpen(false)}
+                  >
+                    <span className="mobile-drawer__num">{project.number}</span>
+                    <span>{project.client}</span>
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </section>
 
         <section className="mobile-drawer__section">
-          <p className="mobile-drawer__label">[CONTACTS]</p>
-          <ul>
-            {SITE.contacts.map((contact) => (
-              <li key={contact.href}>
-                <a
-                  href={contact.href}
-                  target={contact.external ? '_blank' : undefined}
-                  rel={contact.external ? 'noopener noreferrer' : undefined}
-                >
-                  {contact.label}
-                </a>
-              </li>
-            ))}
-            <li style={{ marginTop: 12 }}>
-              <Link to="/visual-diary" onClick={() => setOpen(false)}>
-                {SITE.visualDiaryLabel}
+          <h2 className="mobile-drawer__label">Collections &amp; Research</h2>
+          <ul className="mobile-drawer__clients">
+            {ARCHIVE_PROJECTS.map((project) => {
+              const to = `/project/${project.slug}`;
+              const isActive = normalizedPath === to;
+              return (
+                <li key={project.id}>
+                  <Link
+                    to={to}
+                    className={isActive ? 'is-active' : undefined}
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={() => setOpen(false)}
+                  >
+                    <span className="mobile-drawer__num">{project.number}</span>
+                    <span>{project.client}</span>
+                  </Link>
+                </li>
+              );
+            })}
+            <li className="mobile-drawer__diary">
+              <Link
+                to="/visual-diary"
+                className={isDiaryActive ? 'is-active' : undefined}
+                aria-current={isDiaryActive ? 'page' : undefined}
+                onClick={() => setOpen(false)}
+              >
+                <span>{SITE.visualDiaryLabel} →</span>
               </Link>
             </li>
           </ul>

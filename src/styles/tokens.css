@@ -1,17 +1,20 @@
 :root {
-  --bg: #fdfdfd;
-  --fg: #1d1d1d;
-  --fg-muted: #747474;
+  --bg: #fcfcfc;
+  --surface: #f4f4f3;
+  --border: #e6e6e4;
+  --border-strong: #c8c8c5;
+
+  --fg: #141414;
+  --fg-secondary: #3a3a3a;
+  --fg-muted: #666666;
 
   --font-editorial: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-size-desktop: 12px;
-  --font-size-mobile: 14px;
+  --font-size-body: 13px;
+  --font-size-prose: 14.5px;
+  --font-size-small: 11.5px;
   --line-height-base: 1.45;
+  --line-height-prose: 1.6;
 
-  --sidebar-expanded: 350px;
-  --sidebar-collapsed: 75px;
-  --canvas-offset: 420px;
-  --cluster-width: 520px;
-
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --sidebar-width: 256px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }

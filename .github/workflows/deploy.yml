@@ -30,19 +30,27 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Determine base path
+      - name: Determine base path and site URL
         id: base
         run: |
+          OWNER="${GITHUB_REPOSITORY%%/*}"
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
-          if [[ "$REPO_NAME" == *.github.io ]]; then
+          if [[ -f "public/CNAME" && -s "public/CNAME" ]]; then
+            DOMAIN="$(tr -d '[:space:]' < public/CNAME)"
             echo "path=/" >> $GITHUB_OUTPUT
+            echo "url=https://${DOMAIN}" >> $GITHUB_OUTPUT
+          elif [[ "$REPO_NAME" == *.github.io ]]; then
+            echo "path=/" >> $GITHUB_OUTPUT
+            echo "url=https://${REPO_NAME}" >> $GITHUB_OUTPUT
           else
             echo "path=/${REPO_NAME}/" >> $GITHUB_OUTPUT
+            echo "url=https://${OWNER}.github.io/${REPO_NAME}" >> $GITHUB_OUTPUT
           fi
 
       - name: Build static site
         env:
           BASE_PATH: ${{ steps.base.outputs.path }}
+          SITE_URL: ${{ steps.base.outputs.url }}
         run: npm run build
 
       - name: Upload artifact

@@ -2,32 +2,40 @@ export interface ContactLink {
   label: string;
   href: string;
   external?: boolean;
+  primary?: boolean;
 }
 
 export interface SiteConfig {
   name: string;
+  title: string;
+  description: string;
   bioLines: string[];
+  availability: string;
+  email: string;
   contacts: ContactLink[];
   visualDiaryLabel: string;
 }
 
 export const SITE: SiteConfig = {
   name: 'SEMYON SHVETSOV',
+  title: 'SEMYON SHVETSOV — Art Direction & Design',
+  description:
+    'Editorial portfolio of Semyon Shvetsov — Brand & Visual Designer specializing in Art Direction, Visual Identity, and Packaging.',
   bioLines: ['Brand & Visual Designer.', 'Art Direction & Packaging.'],
+  availability: 'Available for projects',
+  email: 'cvteau17@gmail.com',
   contacts: [
-    {
-      label: 'cvteau17@gmail.com',
-      href: 'mailto:cvteau17@gmail.com',
-    },
     {
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/in/semyon-shvetsov/',
       external: true,
+      primary: true,
     },
     {
       label: 'Telegram',
       href: 'https://t.me/hss_hss_as',
       external: true,
+      primary: true,
     },
     {
       label: 'Instagram',
@@ -40,5 +48,5 @@ export const SITE: SiteConfig = {
       external: true,
     },
   ],
-  visualDiaryLabel: 'VISUAL DIARY',
+  visualDiaryLabel: 'Visual Diary',
 };
