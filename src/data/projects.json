@@ -1,174 +1,7 @@
 [
   {
-    "id": "client-gentle",
-    "number": "01",
-    "section": "clients",
-    "slug": "jessie-luck-gentle",
-    "client": "Jessie Luck — Gentle",
-    "year": "2025",
-    "category": "Art Direction, Album Packaging & Zine",
-    "role": "Art Direction, Cover Artwork, Vinyl/CD Packaging & Editorial Zine",
-    "credits": "Art Direction & Design: Semyon Shvetsov · Artist: Jessie Luck",
-    "summary": "Complete visual direction, album cover, vinyl/CD packaging, and print zine for Jessie Luck’s 10-track album Gentle.",
-    "challenge": "Build a cohesive visual world for a personal, multi-faceted 10-track release that bridges raw nocturnal photography with restrained, iconic album packaging.",
-    "approach": "Designed a custom hand-drawn \"G\" monogram on stark white for the cover and vinyl labels, paired with a dark-toned editorial zine featuring flash portraiture, intimate typography, and physical print textures.",
-    "outcome": "Delivered the full visual release system across streaming cover art, 10-track vinyl and CD sleeves, print booklet, and campaign photography.",
-    "slots": [
-      {
-        "id": "gentle-s1",
-        "kind": "image",
-        "src": "media/thumb/gentle_01.webp",
-        "fullSrc": "media/full/gentle_01.webp",
-        "alt": "Jessie Luck — Gentle editorial zine cover",
-        "position": 1
-      },
-      {
-        "id": "gentle-s2",
-        "kind": "image",
-        "src": "media/thumb/gentle_08.webp",
-        "fullSrc": "media/full/gentle_08.webp",
-        "alt": "Jessie Luck — Gentle vinyl record and silver inner sleeve",
-        "position": 2
-      }
-    ],
-    "slides": [
-      {
-        "id": "gentle-sl1",
-        "kind": "image",
-        "src": "media/full/gentle_01.webp",
-        "alt": "Jessie Luck — Gentle print zine cover",
-        "role": "Editorial Zine Cover",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl2",
-        "kind": "image",
-        "src": "media/full/gentle_02.webp",
-        "alt": "Jessie Luck — Gentle zine spread with portrait",
-        "role": "Editorial Zine Spread",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl3",
-        "kind": "image",
-        "src": "media/full/gentle_03.webp",
-        "alt": "Jessie Luck — night flash photography",
-        "role": "Campaign Photography & Art Direction",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl4",
-        "kind": "image",
-        "src": "media/full/gentle_04.webp",
-        "alt": "Jessie Luck — Gentle typographic campaign frame",
-        "role": "Campaign Visual & Typography",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl5",
-        "kind": "image",
-        "src": "media/full/gentle_05.webp",
-        "alt": "Jessie Luck — Gentle album cover artwork",
-        "role": "Album Cover & Custom Monogram",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl6",
-        "kind": "image",
-        "src": "media/full/gentle_06.webp",
-        "alt": "Jessie Luck — Gentle streaming release preview",
-        "role": "Digital & Streaming Presentation",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl7",
-        "kind": "image",
-        "src": "media/full/gentle_07.webp",
-        "alt": "Jessie Luck — Gentle front and back album sleeve with 10-track tracklist",
-        "role": "Front & Back Sleeve Packaging",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      },
-      {
-        "id": "gentle-sl8",
-        "kind": "image",
-        "src": "media/full/gentle_08.webp",
-        "alt": "Jessie Luck — Gentle vinyl record and metallic sleeve",
-        "role": "Vinyl Pressing & Center Label",
-        "credits": "Art Direction & Design: Semyon Shvetsov"
-      }
-    ]
-  },
-  {
-    "id": "client-1",
-    "number": "02",
-    "section": "clients",
-    "slug": "echotypes-art-direction",
-    "client": "Echotypes",
-    "year": "2025",
-    "category": "Art Direction & Brand Positioning",
-    "location": "Moscow",
-    "role": "Art Direction, Key Visuals & Brand Positioning",
-    "credits": "Semyon Shvetsov · fābula HQ, Moscow",
-    "summary": "Brand positioning, key visuals, and communication system for Echotypes, an independent Moscow music event series at fābula HQ.",
-    "challenge": "Establish a distinctive visual voice for a recurring underground music series across multiple editions (Volume01, Echotypes Live) without relying on generic club flyer tropes.",
-    "approach": "Built a cohesive visual system combining direct-flash photography, blackletter and neo-grotesque typography, and high-contrast editorial layouts across posters and digital announcements.",
-    "outcome": "Delivered a scalable visual communication kit and key visuals deployed across recurring live editions at fābula HQ.",
-    "slots": [
-      {
-        "id": "echotypes-s1",
-        "kind": "image",
-        "src": "media/thumb/echotypes_01.webp",
-        "fullSrc": "media/full/echotypes_01.webp",
-        "alt": "Echotypes Live — key visual 01",
-        "position": 1
-      },
-      {
-        "id": "echotypes-s2",
-        "kind": "image",
-        "src": "media/thumb/echotypes_04.webp",
-        "fullSrc": "media/full/echotypes_04.webp",
-        "alt": "Echotypes Live — key visual 02",
-        "position": 2
-      }
-    ],
-    "slides": [
-      {
-        "id": "echotypes-sl1",
-        "kind": "image",
-        "src": "media/full/echotypes_01.webp",
-        "alt": "Echotypes Live — key visual 01",
-        "role": "Art Direction, Key Visuals & Brand Positioning",
-        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
-      },
-      {
-        "id": "echotypes-sl2",
-        "kind": "image",
-        "src": "media/full/echotypes_04.webp",
-        "alt": "Echotypes Live — red/white key visual",
-        "role": "Key Visual & Communication System",
-        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
-      },
-      {
-        "id": "echotypes-sl3",
-        "kind": "image",
-        "src": "media/full/echotypes_03.webp",
-        "alt": "Echotypes — lineup poster",
-        "role": "Art Direction & Poster Design",
-        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
-      },
-      {
-        "id": "echotypes-sl4",
-        "kind": "image",
-        "src": "media/full/echotypes_02.webp",
-        "alt": "Volume01 — lineup poster",
-        "role": "Brand Positioning & Visual Communications",
-        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
-      }
-    ]
-  },
-  {
     "id": "client-2",
-    "number": "03",
+    "number": "01",
     "section": "clients",
     "slug": "kintsugi-jewelry",
     "client": "Kintsugi Jewelry",
@@ -310,97 +143,454 @@
     ]
   },
   {
-    "id": "client-3",
-    "number": "04",
+    "id": "client-9",
+    "number": "02",
     "section": "clients",
-    "slug": "9mice",
-    "client": "9mice Afterparty",
+    "slug": "natura-siberica",
+    "client": "Natura Siberica",
     "year": "2024",
-    "category": "Art Direction & Key Visual",
-    "role": "Art Direction, Key Visuals & Poster Design",
-    "credits": "Semyon Shvetsov",
-    "summary": "Key visuals and event poster system for the official 9mice afterparty.",
-    "challenge": "Create an immediate, high-impact visual announcement aligned with 9mice’s dark, experimental VIPERR aesthetic while staying legible across digital channels and print posters.",
-    "approach": "Art-directed a stark monochromatic visual series combining distressed photography, metallic textures, and sharp typographic framing tailored for social feeds and venue screens.",
-    "outcome": "Produced a set of event key visuals and promotional posters rolled out across artist and promoter channels.",
+    "category": "Packaging Design",
+    "role": "Packaging Concept, Visualization & Prepress",
+    "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva",
+    "summary": "Packaging design, visual concepts, and print prepress for released and conceptual product lines at Natura Siberica.",
+    "challenge": "Develop shelf-distinctive cosmetics packaging that communicates natural Siberian ingredients while meeting strict retail hierarchy and industrial printing constraints.",
+    "approach": "Created packaging architecture, graphic systems, and realistic visualizations alongside thorough technical prepress — managing foil stamping, embossing, die-cuts, and color separation.",
+    "outcome": "Delivered production-ready packaging suites and conceptual lineups engineered for high-volume print manufacturing.",
     "slots": [
       {
-        "id": "9mice-s1",
+        "id": "natura-siberica-s1",
         "kind": "image",
-        "src": "media/thumb/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
-        "fullSrc": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
-        "alt": "9mice Afterparty — visual 1",
+        "src": "media/thumb/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "fullSrc": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "alt": "Natura Siberica — visual 1",
         "position": 1
       },
       {
-        "id": "9mice-s2",
+        "id": "natura-siberica-s2",
         "kind": "image",
-        "src": "media/thumb/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
-        "fullSrc": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
-        "alt": "9mice Afterparty — visual 2",
+        "src": "media/thumb/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "fullSrc": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "alt": "Natura Siberica — visual 2",
         "position": 2
       }
     ],
     "slides": [
       {
-        "id": "9mice-sl1",
+        "id": "natura-siberica-sl1",
         "kind": "image",
-        "src": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
-        "alt": "9mice Afterparty — slide 1",
-        "role": "Key Visuals & Poster Design",
-        "credits": "Semyon Shvetsov"
+        "src": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
+        "alt": "Natura Siberica — slide 1",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
       },
       {
-        "id": "9mice-sl2",
+        "id": "natura-siberica-sl2",
         "kind": "image",
-        "src": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
-        "alt": "9mice Afterparty — slide 2",
-        "role": "Key Visuals & Poster Design",
-        "credits": "Semyon Shvetsov"
+        "src": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
+        "alt": "Natura Siberica — slide 2",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
       },
       {
-        "id": "9mice-sl3",
+        "id": "natura-siberica-sl3",
         "kind": "image",
-        "src": "media/full/1ozrI3Faqm8113RFdpQUcLZQI.webp",
-        "alt": "9mice Afterparty — slide 3",
-        "role": "Key Visuals & Poster Design",
-        "credits": "Semyon Shvetsov"
+        "src": "media/full/yrD1rG6XRyo6xVKyhBZmbMVTCwo.webp",
+        "alt": "Natura Siberica — slide 3",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl4",
+        "kind": "image",
+        "src": "media/full/aMydGSb6D324jTefSLaAXB1nA.webp",
+        "alt": "Natura Siberica — slide 4",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl5",
+        "kind": "image",
+        "src": "media/full/0eHgoaBK9IBeo5WLMNGnkzhJfY.webp",
+        "alt": "Natura Siberica — slide 5",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl6",
+        "kind": "image",
+        "src": "media/full/p2TGOqDa7NYN77EyvaRUA7CeXs.webp",
+        "alt": "Natura Siberica — slide 6",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl7",
+        "kind": "image",
+        "src": "media/full/yQD9Su6pXA04PsBLy5DjGhyYCc.webp",
+        "alt": "Natura Siberica — slide 7",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl8",
+        "kind": "image",
+        "src": "media/full/yAVb2QZ0GD6U5SoMXvyLZLd49g.webp",
+        "alt": "Natura Siberica — slide 8",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl9",
+        "kind": "image",
+        "src": "media/full/6tVtjWLxfFeDSevjoVS2Yy6YfKU.webp",
+        "alt": "Natura Siberica — slide 9",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl10",
+        "kind": "image",
+        "src": "media/full/2cTEMneK93dWWPLzidzPapNo.webp",
+        "alt": "Natura Siberica — slide 10",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl11",
+        "kind": "image",
+        "src": "media/full/t1ROS4OXZzNiKxKhAjWeQtbGgM.webp",
+        "alt": "Natura Siberica — slide 11",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
+      },
+      {
+        "id": "natura-siberica-sl12",
+        "kind": "image",
+        "src": "media/full/tkmNjnIJe6KUQhWOSP4R6DOGrkw.webp",
+        "alt": "Natura Siberica — slide 12",
+        "role": "Packaging Concept, Visualization & Prepress",
+        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
       }
     ]
   },
   {
-    "id": "client-4",
-    "number": "05",
+    "id": "client-13",
+    "number": "03",
     "section": "clients",
-    "slug": "fakshiza",
-    "client": "@факшиза",
-    "year": "2025",
-    "category": "Art Direction & Key Visual",
-    "location": "Moscow & Saint Petersburg",
-    "role": "Art Direction & Analog Key Visual",
-    "credits": "Semyon Shvetsov · Fleek Media",
-    "summary": "Handcrafted physical collage key visual for underground artist @факшиза’s solo shows in Saint Petersburg (CULT) and Moscow (Dex).",
-    "challenge": "Stand out from glossy digital concert posters while capturing the raw, unfiltered energy of the artist’s live sound.",
-    "approach": "Assembled the artwork entirely by hand before scanning — pairing cut-out paper lettering, chalk drawings on black stock, taped framing, and direct-flash portraiture.",
-    "outcome": "Delivered the primary key visual used to promote both solo dates in Saint Petersburg and Moscow.",
+    "slug": "zavernite",
+    "client": "Zavernite",
+    "year": "2024",
+    "category": "Rebranding",
+    "role": "Brand Platform & Visual Identity Rebranding",
+    "credits": "Street Food Café Chain Rebranding",
+    "summary": "Complete brand platform refresh and visual identity redesign for the street-food café chain \"Zavernite!\".",
+    "challenge": "The previous identity had fragmented meanings, and the name \"Zavernite!\" (\"Wrap it up / Drop by\") did not land as a direct call to action at fast-paced street-level touchpoints.",
+    "approach": "Reframed the brand positioning around speed, warmth, and direct action — rebuilding the logotype, color palette, packaging, menu boards, and storefront graphics for instant readability.",
+    "outcome": "Delivered a cohesive rebranding system applied across packaging, café interiors, signage, and digital communications.",
     "slots": [
       {
-        "id": "fakshiza-s1",
+        "id": "zavernite-s1",
         "kind": "image",
-        "src": "media/thumb/fakshiza_01.webp",
-        "fullSrc": "media/full/fakshiza_01.webp",
-        "alt": "@факшиза — handcrafted analog key visual",
+        "src": "media/thumb/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "fullSrc": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "alt": "Zavernite — visual 1",
         "position": 1
+      },
+      {
+        "id": "zavernite-s2",
+        "kind": "image",
+        "src": "media/thumb/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "fullSrc": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "alt": "Zavernite — visual 2",
+        "position": 2
       }
     ],
     "slides": [
       {
-        "id": "fakshiza-sl1",
+        "id": "zavernite-sl1",
         "kind": "image",
-        "src": "media/full/fakshiza_01.webp",
-        "alt": "@факшиза — handcrafted analog key visual",
-        "role": "Art Direction & Analog Key Visual",
-        "credits": "Semyon Shvetsov · Fleek Media"
+        "src": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
+        "alt": "Zavernite — slide 1",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl2",
+        "kind": "image",
+        "src": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
+        "alt": "Zavernite — slide 2",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl3",
+        "kind": "image",
+        "src": "media/full/1NVD1IcspKgqbEgPTBsy3e0nLb0.webp",
+        "alt": "Zavernite — slide 3",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl4",
+        "kind": "image",
+        "src": "media/full/1QVIotrAqAhKsCAMQz4DwVrNk1Y.webp",
+        "alt": "Zavernite — slide 4",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl5",
+        "kind": "image",
+        "src": "media/full/Akw87Xq4D7kgQ5lxO29Z7WUA8.webp",
+        "alt": "Zavernite — slide 5",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl6",
+        "kind": "image",
+        "src": "media/full/vJbNhJi3VqUentpgTkOCj1JCPzk.webp",
+        "alt": "Zavernite — slide 6",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl7",
+        "kind": "image",
+        "src": "media/full/LNCRNrQkHsHPRyQwYpX30CCb9U.webp",
+        "alt": "Zavernite — slide 7",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl8",
+        "kind": "image",
+        "src": "media/full/A7NlnnPN6eaGdQI7XKEXKxPq5c.webp",
+        "alt": "Zavernite — slide 8",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl9",
+        "kind": "image",
+        "src": "media/full/eFQhqsv0orS4GPlfZsyHM5fAlA.webp",
+        "alt": "Zavernite — slide 9",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl10",
+        "kind": "image",
+        "src": "media/full/9u9K67Q0nYZgrZOIDci0Kaw1vg0.webp",
+        "alt": "Zavernite — slide 10",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl11",
+        "kind": "image",
+        "src": "media/full/48qGmEVbfoLW2ijteyI8Bj4V8Sk.webp",
+        "alt": "Zavernite — slide 11",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      },
+      {
+        "id": "zavernite-sl12",
+        "kind": "image",
+        "src": "media/full/dOwrTiSO1G81dFScyfibbum3hzc.webp",
+        "alt": "Zavernite — slide 12",
+        "role": "Brand Platform & Visual Identity",
+        "credits": "Street Food Café Chain Rebranding"
+      }
+    ]
+  },
+  {
+    "id": "client-8",
+    "number": "04",
+    "section": "clients",
+    "slug": "aperol",
+    "client": "Aperol",
+    "year": "2024",
+    "category": "Brand Activation",
+    "role": "Brand Activation & Environmental Design",
+    "credits": "PR Activations & Objects",
+    "summary": "Visual assets, branded objects, and environmental design for Aperol PR activations.",
+    "challenge": "Extend Aperol’s recognizable brand guidelines into physical event spaces and PR touchpoints while keeping every element fresh and photogenic.",
+    "approach": "Designed spatial graphics, branded objects, signage, and promotional print materials calibrated to the brand’s signature orange palette and summer hospitality tone.",
+    "outcome": "Produced print- and fabrication-ready layouts for physical installations, event merchandise, and PR kits across multiple activations.",
+    "slots": [
+      {
+        "id": "aperol-s1",
+        "kind": "image",
+        "src": "media/thumb/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "fullSrc": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "alt": "Aperol — visual 1",
+        "position": 1
+      },
+      {
+        "id": "aperol-s2",
+        "kind": "image",
+        "src": "media/thumb/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "fullSrc": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "alt": "Aperol — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "aperol-sl1",
+        "kind": "image",
+        "src": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
+        "alt": "Aperol — slide 1",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl2",
+        "kind": "image",
+        "src": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
+        "alt": "Aperol — slide 2",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl3",
+        "kind": "image",
+        "src": "media/full/A291h6Lrq6FsYpSiKGFnJguvSg.webp",
+        "alt": "Aperol — slide 3",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl4",
+        "kind": "image",
+        "src": "media/full/2CJ1G7ktXw8LjwCIIDvBmFsNvI.webp",
+        "alt": "Aperol — slide 4",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl5",
+        "kind": "image",
+        "src": "media/full/OCwwUoSsTyZSu8qYvJUbh6zJZE.webp",
+        "alt": "Aperol — slide 5",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl6",
+        "kind": "image",
+        "src": "media/full/cqDaSwdmczzTwr0iDHBfjmYBWWQ.webp",
+        "alt": "Aperol — slide 6",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      },
+      {
+        "id": "aperol-sl7",
+        "kind": "image",
+        "src": "media/full/l2DqnaR4YQ2eHneGqBEPnnnRIk.webp",
+        "alt": "Aperol — slide 7",
+        "role": "Brand Activation & Environmental Design",
+        "credits": "PR Activations & Objects"
+      }
+    ]
+  },
+  {
+    "id": "client-gentle",
+    "number": "05",
+    "section": "clients",
+    "slug": "jessie-luck-gentle",
+    "client": "Jessie Luck — Gentle",
+    "year": "2025",
+    "category": "Art Direction, Album Packaging & Zine",
+    "role": "Art Direction, Cover Artwork, Vinyl/CD Packaging & Editorial Zine",
+    "credits": "Art Direction & Design: Semyon Shvetsov · Artist: Jessie Luck",
+    "summary": "Complete visual direction, album cover, vinyl/CD packaging, and print zine for Jessie Luck’s 10-track album Gentle.",
+    "challenge": "Build a cohesive visual world for a personal, multi-faceted 10-track release that bridges raw nocturnal photography with restrained, iconic album packaging.",
+    "approach": "Designed a custom hand-drawn \"G\" monogram on stark white for the cover and vinyl labels, paired with a dark-toned editorial zine featuring flash portraiture, intimate typography, and physical print textures.",
+    "outcome": "Delivered the full visual release system across streaming cover art, 10-track vinyl and CD sleeves, print booklet, and campaign photography.",
+    "slots": [
+      {
+        "id": "gentle-s1",
+        "kind": "image",
+        "src": "media/thumb/gentle_01.webp",
+        "fullSrc": "media/full/gentle_01.webp",
+        "alt": "Jessie Luck — Gentle editorial zine cover",
+        "position": 1
+      },
+      {
+        "id": "gentle-s2",
+        "kind": "image",
+        "src": "media/thumb/gentle_08.webp",
+        "fullSrc": "media/full/gentle_08.webp",
+        "alt": "Jessie Luck — Gentle vinyl record and silver inner sleeve",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "gentle-sl1",
+        "kind": "image",
+        "src": "media/full/gentle_01.webp",
+        "alt": "Jessie Luck — Gentle print zine cover",
+        "role": "Editorial Zine Cover",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl2",
+        "kind": "image",
+        "src": "media/full/gentle_02.webp",
+        "alt": "Jessie Luck — Gentle zine spread with portrait",
+        "role": "Editorial Zine Spread",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl3",
+        "kind": "image",
+        "src": "media/full/gentle_03.webp",
+        "alt": "Jessie Luck — night flash photography",
+        "role": "Campaign Photography & Art Direction",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl4",
+        "kind": "image",
+        "src": "media/full/gentle_04.webp",
+        "alt": "Jessie Luck — Gentle typographic campaign frame",
+        "role": "Campaign Visual & Typography",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl5",
+        "kind": "image",
+        "src": "media/full/gentle_05.webp",
+        "alt": "Jessie Luck — Gentle album cover artwork",
+        "role": "Album Cover & Custom Monogram",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl6",
+        "kind": "image",
+        "src": "media/full/gentle_06.webp",
+        "alt": "Jessie Luck — Gentle streaming release preview",
+        "role": "Digital & Streaming Presentation",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl7",
+        "kind": "image",
+        "src": "media/full/gentle_07.webp",
+        "alt": "Jessie Luck — Gentle front and back album sleeve with 10-track tracklist",
+        "role": "Front & Back Sleeve Packaging",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
+      },
+      {
+        "id": "gentle-sl8",
+        "kind": "image",
+        "src": "media/full/gentle_08.webp",
+        "alt": "Jessie Luck — Gentle vinyl record and metallic sleeve",
+        "role": "Vinyl Pressing & Center Label",
+        "credits": "Art Direction & Design: Semyon Shvetsov"
       }
     ]
   },
@@ -596,230 +786,8 @@
     ]
   },
   {
-    "id": "client-8",
-    "number": "08",
-    "section": "clients",
-    "slug": "aperol",
-    "client": "Aperol",
-    "year": "2024",
-    "category": "Brand Activation",
-    "role": "Brand Activation & Environmental Design",
-    "credits": "PR Activations & Objects",
-    "summary": "Visual assets, branded objects, and environmental design for Aperol PR activations.",
-    "challenge": "Extend Aperol’s recognizable brand guidelines into physical event spaces and PR touchpoints while keeping every element fresh and photogenic.",
-    "approach": "Designed spatial graphics, branded objects, signage, and promotional print materials calibrated to the brand’s signature orange palette and summer hospitality tone.",
-    "outcome": "Produced print- and fabrication-ready layouts for physical installations, event merchandise, and PR kits across multiple activations.",
-    "slots": [
-      {
-        "id": "aperol-s1",
-        "kind": "image",
-        "src": "media/thumb/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
-        "fullSrc": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
-        "alt": "Aperol — visual 1",
-        "position": 1
-      },
-      {
-        "id": "aperol-s2",
-        "kind": "image",
-        "src": "media/thumb/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
-        "fullSrc": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
-        "alt": "Aperol — visual 2",
-        "position": 2
-      }
-    ],
-    "slides": [
-      {
-        "id": "aperol-sl1",
-        "kind": "image",
-        "src": "media/full/fri1n27wQOuJB7NDw5rIiA9dIE.webp",
-        "alt": "Aperol — slide 1",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl2",
-        "kind": "image",
-        "src": "media/full/ffBoaFBGUgESplWykvwdUYdIoW4.webp",
-        "alt": "Aperol — slide 2",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl3",
-        "kind": "image",
-        "src": "media/full/A291h6Lrq6FsYpSiKGFnJguvSg.webp",
-        "alt": "Aperol — slide 3",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl4",
-        "kind": "image",
-        "src": "media/full/2CJ1G7ktXw8LjwCIIDvBmFsNvI.webp",
-        "alt": "Aperol — slide 4",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl5",
-        "kind": "image",
-        "src": "media/full/OCwwUoSsTyZSu8qYvJUbh6zJZE.webp",
-        "alt": "Aperol — slide 5",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl6",
-        "kind": "image",
-        "src": "media/full/cqDaSwdmczzTwr0iDHBfjmYBWWQ.webp",
-        "alt": "Aperol — slide 6",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      },
-      {
-        "id": "aperol-sl7",
-        "kind": "image",
-        "src": "media/full/l2DqnaR4YQ2eHneGqBEPnnnRIk.webp",
-        "alt": "Aperol — slide 7",
-        "role": "Brand Activation & Environmental Design",
-        "credits": "PR Activations & Objects"
-      }
-    ]
-  },
-  {
-    "id": "client-9",
-    "number": "09",
-    "section": "clients",
-    "slug": "natura-siberica",
-    "client": "Natura Siberica",
-    "year": "2024",
-    "category": "Packaging Design",
-    "role": "Packaging Concept, Visualization & Prepress",
-    "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva",
-    "summary": "Packaging design, visual concepts, and print prepress for released and conceptual product lines at Natura Siberica.",
-    "challenge": "Develop shelf-distinctive cosmetics packaging that communicates natural Siberian ingredients while meeting strict retail hierarchy and industrial printing constraints.",
-    "approach": "Created packaging architecture, graphic systems, and realistic visualizations alongside thorough technical prepress — managing foil stamping, embossing, die-cuts, and color separation.",
-    "outcome": "Delivered production-ready packaging suites and conceptual lineups engineered for high-volume print manufacturing.",
-    "slots": [
-      {
-        "id": "natura-siberica-s1",
-        "kind": "image",
-        "src": "media/thumb/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
-        "fullSrc": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
-        "alt": "Natura Siberica — visual 1",
-        "position": 1
-      },
-      {
-        "id": "natura-siberica-s2",
-        "kind": "image",
-        "src": "media/thumb/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
-        "fullSrc": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
-        "alt": "Natura Siberica — visual 2",
-        "position": 2
-      }
-    ],
-    "slides": [
-      {
-        "id": "natura-siberica-sl1",
-        "kind": "image",
-        "src": "media/full/SYwWdd0cmA51yDRsZjbhnLSsZs.webp",
-        "alt": "Natura Siberica — slide 1",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl2",
-        "kind": "image",
-        "src": "media/full/POhVhCz9dI9JfnCCCtGcaxx8U.webp",
-        "alt": "Natura Siberica — slide 2",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl3",
-        "kind": "image",
-        "src": "media/full/yrD1rG6XRyo6xVKyhBZmbMVTCwo.webp",
-        "alt": "Natura Siberica — slide 3",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl4",
-        "kind": "image",
-        "src": "media/full/aMydGSb6D324jTefSLaAXB1nA.webp",
-        "alt": "Natura Siberica — slide 4",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl5",
-        "kind": "image",
-        "src": "media/full/0eHgoaBK9IBeo5WLMNGnkzhJfY.webp",
-        "alt": "Natura Siberica — slide 5",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl6",
-        "kind": "image",
-        "src": "media/full/p2TGOqDa7NYN77EyvaRUA7CeXs.webp",
-        "alt": "Natura Siberica — slide 6",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl7",
-        "kind": "image",
-        "src": "media/full/yQD9Su6pXA04PsBLy5DjGhyYCc.webp",
-        "alt": "Natura Siberica — slide 7",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl8",
-        "kind": "image",
-        "src": "media/full/yAVb2QZ0GD6U5SoMXvyLZLd49g.webp",
-        "alt": "Natura Siberica — slide 8",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl9",
-        "kind": "image",
-        "src": "media/full/6tVtjWLxfFeDSevjoVS2Yy6YfKU.webp",
-        "alt": "Natura Siberica — slide 9",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl10",
-        "kind": "image",
-        "src": "media/full/2cTEMneK93dWWPLzidzPapNo.webp",
-        "alt": "Natura Siberica — slide 10",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl11",
-        "kind": "image",
-        "src": "media/full/t1ROS4OXZzNiKxKhAjWeQtbGgM.webp",
-        "alt": "Natura Siberica — slide 11",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      },
-      {
-        "id": "natura-siberica-sl12",
-        "kind": "image",
-        "src": "media/full/tkmNjnIJe6KUQhWOSP4R6DOGrkw.webp",
-        "alt": "Natura Siberica — slide 12",
-        "role": "Packaging Concept, Visualization & Prepress",
-        "credits": "Art Direction: Elena Beschastnaya, Maya Mihaleva"
-      }
-    ]
-  },
-  {
     "id": "client-11",
-    "number": "10",
+    "number": "08",
     "section": "clients",
     "slug": "glofi",
     "client": "Glofi",
@@ -955,6 +923,158 @@
         "alt": "Glofi — slide 13",
         "role": "Brand Identity for AI Platform",
         "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-15",
+    "number": "09",
+    "section": "clients",
+    "slug": "nn-creative",
+    "client": "NN Creative",
+    "year": "2024",
+    "category": "Visual Identity",
+    "location": "Nizhny Novgorod",
+    "role": "Visual Identity & System Design",
+    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
+    "summary": "Visual identity for the Nizhny Novgorod Creative Industries Competition, a regional platform supporting local cultural and craft initiatives.",
+    "challenge": "Build an institutional identity that feels energetic and contemporary to independent creators while remaining credible for regional cultural bodies.",
+    "approach": "Created a modular geometric graphic language inspired by regional craft traditions, paired with structured grid typography that scales cleanly from posters to certificates and digital banners.",
+    "outcome": "Delivered a complete competition identity covering event graphics, social templates, printed materials, and merchandise.",
+    "slots": [
+      {
+        "id": "nn-creative-s1",
+        "kind": "image",
+        "src": "media/thumb/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "fullSrc": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "alt": "NN Creative — visual 1",
+        "position": 1
+      },
+      {
+        "id": "nn-creative-s2",
+        "kind": "image",
+        "src": "media/thumb/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "fullSrc": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "alt": "NN Creative — visual 2",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "nn-creative-sl1",
+        "kind": "image",
+        "src": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
+        "alt": "NN Creative — slide 1",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl2",
+        "kind": "image",
+        "src": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
+        "alt": "NN Creative — slide 2",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl3",
+        "kind": "image",
+        "src": "media/full/dAQmXwASffCASmiL87gB1328Jco.webp",
+        "alt": "NN Creative — slide 3",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl4",
+        "kind": "image",
+        "src": "media/full/myf0YlJiyb80baqWa46yu57BRSw.webp",
+        "alt": "NN Creative — slide 4",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl5",
+        "kind": "image",
+        "src": "media/full/FrKJdyLRRvy2aEhiwSKSu77EPDI.webp",
+        "alt": "NN Creative — slide 5",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      },
+      {
+        "id": "nn-creative-sl6",
+        "kind": "image",
+        "src": "media/full/HQSoHJDyilqG7ctNsu0gZUge6Y.webp",
+        "alt": "NN Creative — slide 6",
+        "role": "Visual Identity for Creative Industries Competition",
+        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+      }
+    ]
+  },
+  {
+    "id": "client-1",
+    "number": "10",
+    "section": "clients",
+    "slug": "echotypes-art-direction",
+    "client": "Echotypes",
+    "year": "2025",
+    "category": "Art Direction & Brand Positioning",
+    "location": "Moscow",
+    "role": "Art Direction, Key Visuals & Brand Positioning",
+    "credits": "Semyon Shvetsov · fābula HQ, Moscow",
+    "summary": "Brand positioning, key visuals, and communication system for Echotypes, an independent Moscow music event series at fābula HQ.",
+    "challenge": "Establish a distinctive visual voice for a recurring underground music series across multiple editions (Volume01, Echotypes Live) without relying on generic club flyer tropes.",
+    "approach": "Built a cohesive visual system combining direct-flash photography, blackletter and neo-grotesque typography, and high-contrast editorial layouts across posters and digital announcements.",
+    "outcome": "Delivered a scalable visual communication kit and key visuals deployed across recurring live editions at fābula HQ.",
+    "slots": [
+      {
+        "id": "echotypes-s1",
+        "kind": "image",
+        "src": "media/thumb/echotypes_01.webp",
+        "fullSrc": "media/full/echotypes_01.webp",
+        "alt": "Echotypes Live — key visual 01",
+        "position": 1
+      },
+      {
+        "id": "echotypes-s2",
+        "kind": "image",
+        "src": "media/thumb/echotypes_04.webp",
+        "fullSrc": "media/full/echotypes_04.webp",
+        "alt": "Echotypes Live — key visual 02",
+        "position": 2
+      }
+    ],
+    "slides": [
+      {
+        "id": "echotypes-sl1",
+        "kind": "image",
+        "src": "media/full/echotypes_01.webp",
+        "alt": "Echotypes Live — key visual 01",
+        "role": "Art Direction, Key Visuals & Brand Positioning",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl2",
+        "kind": "image",
+        "src": "media/full/echotypes_04.webp",
+        "alt": "Echotypes Live — red/white key visual",
+        "role": "Key Visual & Communication System",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl3",
+        "kind": "image",
+        "src": "media/full/echotypes_03.webp",
+        "alt": "Echotypes — lineup poster",
+        "role": "Art Direction & Poster Design",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
+      },
+      {
+        "id": "echotypes-sl4",
+        "kind": "image",
+        "src": "media/full/echotypes_02.webp",
+        "alt": "Volume01 — lineup poster",
+        "role": "Brand Positioning & Visual Communications",
+        "credits": "Semyon Shvetsov · fābula HQ, Moscow"
       }
     ]
   },
@@ -1100,217 +1220,97 @@
     ]
   },
   {
-    "id": "client-13",
+    "id": "client-3",
     "number": "12",
     "section": "clients",
-    "slug": "zavernite",
-    "client": "Zavernite",
+    "slug": "9mice",
+    "client": "9mice Afterparty",
     "year": "2024",
-    "category": "Rebranding",
-    "role": "Brand Platform & Visual Identity Rebranding",
-    "credits": "Street Food Café Chain Rebranding",
-    "summary": "Complete brand platform refresh and visual identity redesign for the street-food café chain \"Zavernite!\".",
-    "challenge": "The previous identity had fragmented meanings, and the name \"Zavernite!\" (\"Wrap it up / Drop by\") did not land as a direct call to action at fast-paced street-level touchpoints.",
-    "approach": "Reframed the brand positioning around speed, warmth, and direct action — rebuilding the logotype, color palette, packaging, menu boards, and storefront graphics for instant readability.",
-    "outcome": "Delivered a cohesive rebranding system applied across packaging, café interiors, signage, and digital communications.",
+    "category": "Art Direction & Key Visual",
+    "role": "Art Direction, Key Visuals & Poster Design",
+    "credits": "Semyon Shvetsov",
+    "summary": "Key visuals and event poster system for the official 9mice afterparty.",
+    "challenge": "Create an immediate, high-impact visual announcement aligned with 9mice’s dark, experimental VIPERR aesthetic while staying legible across digital channels and print posters.",
+    "approach": "Art-directed a stark monochromatic visual series combining distressed photography, metallic textures, and sharp typographic framing tailored for social feeds and venue screens.",
+    "outcome": "Produced a set of event key visuals and promotional posters rolled out across artist and promoter channels.",
     "slots": [
       {
-        "id": "zavernite-s1",
+        "id": "9mice-s1",
         "kind": "image",
-        "src": "media/thumb/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
-        "fullSrc": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
-        "alt": "Zavernite — visual 1",
+        "src": "media/thumb/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "fullSrc": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "alt": "9mice Afterparty — visual 1",
         "position": 1
       },
       {
-        "id": "zavernite-s2",
+        "id": "9mice-s2",
         "kind": "image",
-        "src": "media/thumb/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
-        "fullSrc": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
-        "alt": "Zavernite — visual 2",
+        "src": "media/thumb/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "fullSrc": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "alt": "9mice Afterparty — visual 2",
         "position": 2
       }
     ],
     "slides": [
       {
-        "id": "zavernite-sl1",
+        "id": "9mice-sl1",
         "kind": "image",
-        "src": "media/full/1Vkmg9ur3ieqaKscM0RwtwBtiM.webp",
-        "alt": "Zavernite — slide 1",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
+        "src": "media/full/gkDwCbagAyyuiYKPZow2Io8D5Q.webp",
+        "alt": "9mice Afterparty — slide 1",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
       },
       {
-        "id": "zavernite-sl2",
+        "id": "9mice-sl2",
         "kind": "image",
-        "src": "media/full/vCs8pgMpdYD5j4hOwCKJpmWpWY.webp",
-        "alt": "Zavernite — slide 2",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
+        "src": "media/full/3IDnaDhZE6D7WGOqRoB0uRoNSoU.webp",
+        "alt": "9mice Afterparty — slide 2",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
       },
       {
-        "id": "zavernite-sl3",
+        "id": "9mice-sl3",
         "kind": "image",
-        "src": "media/full/1NVD1IcspKgqbEgPTBsy3e0nLb0.webp",
-        "alt": "Zavernite — slide 3",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl4",
-        "kind": "image",
-        "src": "media/full/1QVIotrAqAhKsCAMQz4DwVrNk1Y.webp",
-        "alt": "Zavernite — slide 4",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl5",
-        "kind": "image",
-        "src": "media/full/Akw87Xq4D7kgQ5lxO29Z7WUA8.webp",
-        "alt": "Zavernite — slide 5",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl6",
-        "kind": "image",
-        "src": "media/full/vJbNhJi3VqUentpgTkOCj1JCPzk.webp",
-        "alt": "Zavernite — slide 6",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl7",
-        "kind": "image",
-        "src": "media/full/LNCRNrQkHsHPRyQwYpX30CCb9U.webp",
-        "alt": "Zavernite — slide 7",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl8",
-        "kind": "image",
-        "src": "media/full/A7NlnnPN6eaGdQI7XKEXKxPq5c.webp",
-        "alt": "Zavernite — slide 8",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl9",
-        "kind": "image",
-        "src": "media/full/eFQhqsv0orS4GPlfZsyHM5fAlA.webp",
-        "alt": "Zavernite — slide 9",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl10",
-        "kind": "image",
-        "src": "media/full/9u9K67Q0nYZgrZOIDci0Kaw1vg0.webp",
-        "alt": "Zavernite — slide 10",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl11",
-        "kind": "image",
-        "src": "media/full/48qGmEVbfoLW2ijteyI8Bj4V8Sk.webp",
-        "alt": "Zavernite — slide 11",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
-      },
-      {
-        "id": "zavernite-sl12",
-        "kind": "image",
-        "src": "media/full/dOwrTiSO1G81dFScyfibbum3hzc.webp",
-        "alt": "Zavernite — slide 12",
-        "role": "Brand Platform & Visual Identity",
-        "credits": "Street Food Café Chain Rebranding"
+        "src": "media/full/1ozrI3Faqm8113RFdpQUcLZQI.webp",
+        "alt": "9mice Afterparty — slide 3",
+        "role": "Key Visuals & Poster Design",
+        "credits": "Semyon Shvetsov"
       }
     ]
   },
   {
-    "id": "client-15",
+    "id": "client-4",
     "number": "13",
     "section": "clients",
-    "slug": "nn-creative",
-    "client": "NN Creative",
-    "year": "2024",
-    "category": "Visual Identity",
-    "location": "Nizhny Novgorod",
-    "role": "Visual Identity & System Design",
-    "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov",
-    "summary": "Visual identity for the Nizhny Novgorod Creative Industries Competition, a regional platform supporting local cultural and craft initiatives.",
-    "challenge": "Build an institutional identity that feels energetic and contemporary to independent creators while remaining credible for regional cultural bodies.",
-    "approach": "Created a modular geometric graphic language inspired by regional craft traditions, paired with structured grid typography that scales cleanly from posters to certificates and digital banners.",
-    "outcome": "Delivered a complete competition identity covering event graphics, social templates, printed materials, and merchandise.",
+    "slug": "fakshiza",
+    "client": "@факшиза",
+    "year": "2025",
+    "category": "Art Direction & Key Visual",
+    "location": "Moscow & Saint Petersburg",
+    "role": "Art Direction & Analog Key Visual",
+    "credits": "Semyon Shvetsov · Fleek Media",
+    "summary": "Handcrafted physical collage key visual for underground artist @факшиза’s solo shows in Saint Petersburg (CULT) and Moscow (Dex).",
+    "challenge": "Stand out from glossy digital concert posters while capturing the raw, unfiltered energy of the artist’s live sound.",
+    "approach": "Assembled the artwork entirely by hand before scanning — pairing cut-out paper lettering, chalk drawings on black stock, taped framing, and direct-flash portraiture.",
+    "outcome": "Delivered the primary key visual used to promote both solo dates in Saint Petersburg and Moscow.",
     "slots": [
       {
-        "id": "nn-creative-s1",
+        "id": "fakshiza-s1",
         "kind": "image",
-        "src": "media/thumb/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
-        "fullSrc": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
-        "alt": "NN Creative — visual 1",
+        "src": "media/thumb/fakshiza_01.webp",
+        "fullSrc": "media/full/fakshiza_01.webp",
+        "alt": "@факшиза — handcrafted analog key visual",
         "position": 1
-      },
-      {
-        "id": "nn-creative-s2",
-        "kind": "image",
-        "src": "media/thumb/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
-        "fullSrc": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
-        "alt": "NN Creative — visual 2",
-        "position": 2
       }
     ],
     "slides": [
       {
-        "id": "nn-creative-sl1",
+        "id": "fakshiza-sl1",
         "kind": "image",
-        "src": "media/full/TDJ6r8hW2wRRBXRmeh1TSMlwU5Q.webp",
-        "alt": "NN Creative — slide 1",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
-      },
-      {
-        "id": "nn-creative-sl2",
-        "kind": "image",
-        "src": "media/full/NOWdh92mM9cqzf2YfamqFFSzYjw.webp",
-        "alt": "NN Creative — slide 2",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
-      },
-      {
-        "id": "nn-creative-sl3",
-        "kind": "image",
-        "src": "media/full/dAQmXwASffCASmiL87gB1328Jco.webp",
-        "alt": "NN Creative — slide 3",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
-      },
-      {
-        "id": "nn-creative-sl4",
-        "kind": "image",
-        "src": "media/full/myf0YlJiyb80baqWa46yu57BRSw.webp",
-        "alt": "NN Creative — slide 4",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
-      },
-      {
-        "id": "nn-creative-sl5",
-        "kind": "image",
-        "src": "media/full/FrKJdyLRRvy2aEhiwSKSu77EPDI.webp",
-        "alt": "NN Creative — slide 5",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
-      },
-      {
-        "id": "nn-creative-sl6",
-        "kind": "image",
-        "src": "media/full/HQSoHJDyilqG7ctNsu0gZUge6Y.webp",
-        "alt": "NN Creative — slide 6",
-        "role": "Visual Identity for Creative Industries Competition",
-        "credits": "Design: Semyon Shvetsov · Curator: Max Kuzhegetov"
+        "src": "media/full/fakshiza_01.webp",
+        "alt": "@факшиза — handcrafted analog key visual",
+        "role": "Art Direction & Analog Key Visual",
+        "credits": "Semyon Shvetsov · Fleek Media"
       }
     ]
   },
