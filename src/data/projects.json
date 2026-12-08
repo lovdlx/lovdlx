@@ -1416,12 +1416,12 @@
     "client": "Clothing Design / Printmaking",
     "year": "2025",
     "category": "Clothing Design & Printmaking",
-    "role": "Apparel Graphics & Screen Printing",
-    "credits": "Semyon Shvetsov · CRYON, Mehanizm",
-    "summary": "Selected graphic apparel and screen-printed merchandise created for independent music projects and labels.",
-    "challenge": "Design wearable graphic pieces that translate bold studio typography onto heavy cotton without losing crispness in single-pass screen printing.",
-    "approach": "Developed custom typographic graphics calibrated for matte white screen-print ink on 210 g/m² 100% cotton blanks — including the CRYON \"Audio Tee\" and Mehanizm Merch editions.",
-    "outcome": "Produced print-ready separations and limited-run screen-printed apparel releases.",
+    "role": "Apparel Graphics, Print Production & Manufacturing",
+    "credits": "Design & Production: Semyon Shvetsov · CRYON, Mehanizm, Echotypes, #CLU",
+    "summary": "Selected graphic apparel and merchandise designed and produced by Semyon Shvetsov for independent music projects, collectives, labels, and events.",
+    "challenge": "Design and oversee production of wearable graphic pieces that translate bold typography, raster imagery, and illustration onto heavyweight cotton with consistent print fidelity across screen printing and DTG.",
+    "approach": "Developed custom typographic and illustrative graphics calibrated for production on 210 g/m² 100% cotton blanks, managing prepress, print specs, and manufacturing across matte white screen-printed editions (CRYON \"Audio Tee\", Mehanizm Merch) and DTG-printed editions (Echotypes Merch, #CLU Collective Limits Unbound).",
+    "outcome": "Led end-to-end production from prepress and print-ready separations to finished limited-run screen-printed and DTG apparel releases.",
     "slots": [
       {
         "id": "clothing-s1",
@@ -1446,16 +1446,32 @@
         "kind": "image",
         "src": "media/full/clothing_cryon_audio.webp",
         "alt": "CRYON Audio Tee — screen-printed cotton T-shirt",
-        "role": "CRYON \"Audio Tee\" · Matte white screen print · 100% Cotton, 210 g/m²",
-        "credits": "Semyon Shvetsov · CRYON"
+        "role": "CRYON \"Audio Tee\" · Design & Production · Matte white screen print · 100% Cotton, 210 g/m²",
+        "credits": "Design & Production: Semyon Shvetsov · CRYON"
       },
       {
         "id": "clothing-sl2",
         "kind": "image",
         "src": "media/full/clothing_mehanizm.webp",
         "alt": "Mehanizm Merch — screen-printed cotton T-shirt",
-        "role": "Mehanizm Merch · Matte white screen print · 100% Cotton, 210 g/m²",
-        "credits": "Semyon Shvetsov · Mehanizm"
+        "role": "Mehanizm Merch · Design & Production · Matte white screen print · 100% Cotton, 210 g/m²",
+        "credits": "Design & Production: Semyon Shvetsov · Mehanizm"
+      },
+      {
+        "id": "clothing-sl3",
+        "kind": "image",
+        "src": "media/full/clothing_echotypes.png",
+        "alt": "Echotypes Merch — DTG-printed cotton T-shirt",
+        "role": "Echotypes Merch · Design & Production · DTG print · 100% Cotton, 210 g/m²",
+        "credits": "Design & Production: Semyon Shvetsov · Echotypes"
+      },
+      {
+        "id": "clothing-sl4",
+        "kind": "image",
+        "src": "media/full/clothing_clu.jpg",
+        "alt": "#CLU (Collective Limits Unbound) Merch — DTG-printed cotton T-shirt",
+        "role": "#CLU Merch (Jessie Luck + Clayt Carter) · Design & Production · DTG print · 100% Cotton, 210 g/m²",
+        "credits": "Design & Production: Semyon Shvetsov · #CLU (Jessie Luck + Clayt Carter)"
       }
     ]
   },
