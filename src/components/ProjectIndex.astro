@@ -30,12 +30,20 @@ const controls = [
     <section class="archive-rail" aria-label="Project index">
       <div class="rail-tools">
       <div class="archive-controls" data-controls>
-        {controls.map(({ key, heading, choices }) => <fieldset class="controls-group">
-          <legend class="metadata">{heading}</legend>
-          <div class="control-options">
-            {choices.map(([value, name], index) => <button type="button" class="control" data-key={key} data-value={value} aria-pressed={index === 0}>{name}</button>)}
+        {controls.map(({ key, heading, choices }) => <div class="controls-group" role="group" aria-labelledby={`filter-label-${key}`} data-filter-group={key}>
+          <span class="control-heading metadata" id={`filter-label-${key}`}>{heading}</span>
+          <button type="button" class="filter-toggle" data-filter-toggle={key} aria-expanded="false" aria-controls={`filter-panel-${key}`} aria-labelledby={`filter-label-${key} filter-value-${key}`}>
+            <span id={`filter-value-${key}`} data-filter-value>{choices[0][1]}</span>
+            <span class="filter-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="control-options-shell" id={`filter-panel-${key}`}>
+            <div class="control-options-clip">
+              <div class="control-options">
+                {choices.map(([value, name], index) => <button type="button" class="control" data-key={key} data-value={value} aria-pressed={index === 0}>{name}</button>)}
+              </div>
+            </div>
           </div>
-        </fieldset>)}
+        </div>)}
         <div class="filter-summary">
           <span class="metadata" role="status" data-result-count>{projects.length} projects</span>
           <button type="button" class="filter-reset" data-clear-filters hidden>Clear filters</button>

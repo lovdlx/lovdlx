@@ -49,8 +49,10 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
 .archive-controls { padding: 10px var(--gutter) 14px; }
 .grid-intro { display: none; padding: 12px var(--gutter); }
 .grid-intro span { display: block; color: var(--ink-muted); }
-.controls-group { display: flex; align-items: baseline; border: 0; padding: 0; min-width: 0; }
-.controls-group legend { float: left; width: 77px; padding: 7px 0; color: var(--ink-muted); }
+.controls-group { display: grid; grid-template-columns: 85px minmax(0, 1fr); align-items: baseline; min-width: 0; }
+.control-heading { padding-block: 7px; color: var(--ink-muted); }
+.filter-toggle { display: none; }
+.control-options-shell, .control-options-clip { min-width: 0; }
 .control-options { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2px; }
 .control { padding: 4px 8px; min-height: 28px; color: var(--ink-muted); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; transition: color var(--dur-hover) var(--ease-sharp); }
 .control[aria-pressed="true"] { color: var(--ink); }
@@ -97,7 +99,7 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
 .frame-controls button:hover { text-decoration: underline; text-underline-offset: .16em; }
 .archive[data-view="grid"] { grid-template-columns: minmax(210px, 21%) minmax(0, 1fr); }
 .archive[data-view="grid"] :is(.preview,.index-only) { display: none; }
-.archive[data-view="grid"] .controls-group legend { width: 72px; }
+.archive[data-view="grid"] .controls-group { grid-template-columns: 80px minmax(0, 1fr); }
 .archive[data-view="grid"] .grid-intro { display: block; }
 .grid-only { padding: var(--gutter); min-width: 0; }
 .grid-group + .grid-group { margin-top: 36px; }
@@ -158,6 +160,34 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
   .project-row[data-active]:not(:focus-visible):not(:hover) .row-title { text-decoration: none; }
   .grid-group-items { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .control { min-height: 34px; }
+  .controls-group, .archive[data-view="grid"] .controls-group { grid-template-columns: 100px minmax(0, 1fr); }
+  [data-filter-ready] .controls-group { align-items: center; }
+  [data-filter-ready] .control-heading { grid-column: 1; grid-row: 1; pointer-events: none; z-index: 1; }
+  [data-filter-ready] .filter-toggle {
+    display: grid; grid-template-columns: minmax(0, 1fr) 12px; align-items: center;
+    grid-column: 1 / -1; grid-row: 1; width: 100%; min-height: 44px;
+    padding: 8px 8px 8px 100px; gap: 12px; text-align: left;
+    font-size: 12px; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .filter-chevron {
+    justify-self: center; width: 6px; height: 6px;
+    border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 180ms ease;
+  }
+  .filter-toggle[aria-expanded="true"] .filter-chevron { transform: translateY(2px) rotate(225deg); }
+  [data-filter-ready] .control-options-shell {
+    grid-column: 2; display: grid; grid-template-rows: 0fr;
+    visibility: hidden; opacity: 0;
+    transition: grid-template-rows 180ms ease, opacity 180ms ease, visibility 180ms;
+  }
+  [data-filter-ready] .control-options-clip { min-height: 0; overflow: hidden; }
+  [data-filter-ready] .controls-group[data-expanded] .control-options-shell {
+    grid-template-rows: 1fr; visibility: visible; opacity: 1;
+  }
+  .control-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+  .control { text-align: left; white-space: normal; padding-inline: 0; }
+  [data-filter-ready] .control-options { padding-block: 0 10px; }
   .case-index { position: static; max-height: none; gap: 20px; }
   .info-layout h1 { margin-bottom: 24px; }
 }
@@ -166,8 +196,7 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
   .site-nav { justify-content: center; gap: 8px; font-size: 11px; letter-spacing: .04em; }
   .clock { font-size: 9px; letter-spacing: 0; }
   .topbar { grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px; }
-  .controls-group legend { width: 72px; }
-  .control { font-size: 11px; padding-inline: 6px; }
+  .control { font-size: 11px; }
 }
 @media (max-width: 350px) {
   .site-nav { justify-content: flex-end; gap: 12px; }

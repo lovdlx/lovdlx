@@ -23,6 +23,7 @@ function connectArchive(index) {
   const open = preview.querySelector('[data-open]');
   const frameButtons = Array.from(preview.querySelectorAll('[data-step]'));
   const frameControls = preview.querySelector('[data-frame-controls]');
+  const filterGroups = Array.from(index.querySelectorAll('[data-filter-group]'));
   const archivePath = document.body.dataset.archivePath;
   const desktop = matchMedia('(min-width: 900px)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -41,6 +42,21 @@ function connectArchive(index) {
   let activeProject;
   let activeFrame = 0;
   let drawRequest = 0;
+
+  function expandFilter(group, expanded) {
+    group.toggleAttribute('data-expanded', expanded);
+    group.querySelector('[data-filter-toggle]').setAttribute('aria-expanded', String(expanded));
+    group.querySelector('.control-options-shell').inert = !desktop.matches && !expanded;
+  }
+
+  function syncFilterLayout() {
+    for (const group of filterGroups) {
+      if (!desktop.matches && group.querySelector('.control-options-shell').contains(document.activeElement)) {
+        group.querySelector('[data-filter-toggle]').focus();
+      }
+      expandFilter(group, false);
+    }
+  }
 
   function readState() {
     const url = new URL(location.href);
@@ -196,6 +212,10 @@ function connectArchive(index) {
     visibleProjects = [...groups.values()].flat();
     paintGroups(state.view === 'grid' ? grid : rowsContent, state.view === 'grid', groups);
     for (const button of controls) button.setAttribute('aria-pressed', String(state[button.dataset.key] === button.dataset.value));
+    for (const group of filterGroups) {
+      const selected = controls.find(button => button.dataset.key === group.dataset.filterGroup && button.dataset.value === state[group.dataset.filterGroup]);
+      group.querySelector('[data-filter-value]').textContent = selected.textContent;
+    }
     const count = visibleProjects.length;
     resultCount.textContent = `${count} ${count === 1 ? 'project' : 'projects'}${state.source === 'archive' ? ' from the archive' : ''}`;
     clearFilters.hidden = Object.keys(filters).every(key => state[key] === 'all');
@@ -215,12 +235,35 @@ function connectArchive(index) {
   }
 
   index.querySelector('[data-controls]').addEventListener('click', event => {
+    const toggle = event.target.closest('[data-filter-toggle]');
+    if (toggle) {
+      const selectedGroup = toggle.closest('[data-filter-group]');
+      const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+      for (const group of filterGroups) expandFilter(group, group === selectedGroup && expanded);
+      return;
+    }
     const button = event.target.closest('[data-key]');
-    if (button) setState({ ...state, [button.dataset.key]: button.dataset.value });
+    if (button) {
+      setState({ ...state, [button.dataset.key]: button.dataset.value });
+      if (!desktop.matches) {
+        const group = button.closest('[data-filter-group]');
+        group.querySelector('[data-filter-toggle]').focus();
+        expandFilter(group, false);
+      }
+    }
+  });
+  index.querySelector('[data-controls]').addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || desktop.matches) return;
+    const group = event.target.closest('[data-expanded]');
+    if (!group) return;
+    event.preventDefault();
+    group.querySelector('[data-filter-toggle]').focus();
+    expandFilter(group, false);
   });
   clearFilters.addEventListener('click', () => {
     setState({ ...state, ...filters });
-    index.querySelector('[data-key="discipline"][data-value="all"]').focus();
+    const group = index.querySelector('[data-filter-group="discipline"]');
+    (desktop.matches ? group.querySelector('[data-value="all"]') : group.querySelector('[data-filter-toggle]')).focus();
   });
   for (const project of projects) {
     const link = rows.get(project.slug).querySelector('a');
@@ -255,7 +298,12 @@ function connectArchive(index) {
     window.scrollTo({ top: 0 });
   });
   window.addEventListener('popstate', () => { state = readState(); render(); });
-  desktop.addEventListener('change', () => drawPreview(activeProject, activeFrame));
+  desktop.addEventListener('change', () => {
+    syncFilterLayout();
+    drawPreview(activeProject, activeFrame);
+  });
+  index.setAttribute('data-filter-ready', '');
+  syncFilterLayout();
   render();
   const tools = index.querySelector('.rail-tools');
   new ResizeObserver(() => document.documentElement.style.setProperty('--rail-h', `${tools.offsetHeight}px`)).observe(tools);
