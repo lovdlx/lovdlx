@@ -144,6 +144,9 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
 }
 @media (max-width: 899px) {
   :root { --archive-gap: 22px; }
+  .clock { display: none; }
+  .topbar { grid-template-columns: auto minmax(0, 1fr); }
+  .site-nav { justify-content: flex-end; }
   html { scroll-padding-top: calc(var(--header-h) + 8px); }
   .archive, .archive[data-view="grid"], .case-layout, .info-layout { display: block; }
   .preview { display: none; }
@@ -195,7 +198,7 @@ button { color: inherit; background: none; border: 0; font: inherit; cursor: poi
   :root { --gutter: 12px; }
   .site-nav { justify-content: center; gap: 8px; font-size: 11px; letter-spacing: .04em; }
   .clock { font-size: 9px; letter-spacing: 0; }
-  .topbar { grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px; }
+  .topbar { gap: 7px; }
   .control { font-size: 11px; }
 }
 @media (max-width: 350px) {
