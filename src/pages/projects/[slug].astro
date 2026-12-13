@@ -1,0 +1,58 @@
+---
+import Site from '../../layouts/Site.astro';
+import { assetPath, projects, projectPath, projectSection, projectsBySection, sections } from '../../data/catalogue';
+import { disciplineNames, contextNames } from '../../data/taxonomy';
+export const getStaticPaths = () => projects.map(project => ({
+  params: { slug: project.slug }, props: { project },
+}));
+const { project } = Astro.props;
+const visitors = [projectSection(project), ...(projectsBySection('all').includes(project) ? ['all'] : [])].map(section => {
+  const list = projectsBySection(section);
+  const index = list.indexOf(project);
+  const toLink = item => item && { title: item.title, href: projectPath(item.slug) };
+  return { section, ...sections[section], previous: toLink(list[index - 1]), next: toLink(list[index + 1]) };
+});
+const [{ section, label, path, previous, next }] = visitors;
+---
+<Site title={`${project.title} — LOVDLX`} description={project.summary} section={section}>
+  <main id="content" class="case-layout" data-case-sections={JSON.stringify(visitors)}>
+    <aside class="case-index">
+      <a class="case-back metadata" href={path} data-case-back>← Back to {label}</a>
+      <div class="case-intro">
+        <p class="metadata muted">{project.code}{project.year && ` — ${project.year}`}</p>
+        <h1>{project.title}</h1>
+        <dl class="case-meta">
+          {project.role && <div><dt class="metadata">Role</dt><dd>{project.role}</dd></div>}
+          <div><dt class="metadata">Discipline</dt><dd>{project.disciplines.map(key => disciplineNames[key]).join(', ')}</dd></div>
+          <div><dt class="metadata">Context</dt><dd>{project.contexts.map(key => contextNames[key]).join(', ')}</dd></div>
+          {project.location && <div><dt class="metadata">Location</dt><dd>{project.location}</dd></div>}
+          {project.credits && <div><dt class="metadata">Credits</dt><dd>{project.credits}</dd></div>}
+        </dl>
+        {project.summary && <p class="case-summary">{project.summary}</p>}
+      </div>
+      <nav class="case-neighbours" aria-label="Adjacent projects">
+        <a href={previous?.href} hidden={!previous} data-case-neighbour="previous"><span class="metadata">← Prev</span><span>{previous?.title}</span></a>
+        <a href={next?.href} hidden={!next} data-case-neighbour="next"><span class="metadata">Next →</span><span>{next?.title}</span></a>
+      </nav>
+    </aside>
+    <section class="case-gallery" aria-label={`${project.title} visuals`}>
+      {project.youtubeId && project.gallery.length === 0 && <figure class="case-youtube">
+        <iframe src={`https://www.youtube-nocookie.com/embed/${project.youtubeId}`} title={project.title} allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption class="metadata"><span>01</span><a href={`https://www.youtube.com/watch?v=${project.youtubeId}`}>Watch on YouTube ↗</a></figcaption>
+      </figure>}
+      {project.mediaStatus && <p class="media-placeholder case-placeholder metadata">{project.mediaStatus}</p>}
+      {project.gallery.map((media, index) => <figure>
+        {media.kind === 'video' ?
+          <video width={media.width} height={media.height} poster={assetPath(media.poster)} data-src={assetPath(media.src)} muted loop playsinline controls aria-label={media.alt}></video> :
+          <img src={assetPath(media.src)} alt={media.alt} width={media.width} height={media.height} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" fetchpriority={index === 0 ? 'high' : undefined} />}
+        <figcaption class="metadata">
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <span>{project.youtubeId && media.kind === 'video' ?
+            <a href={`https://www.youtube.com/watch?v=${project.youtubeId}`}>Watch on YouTube ↗</a> :
+            media.caption || media.alt}</span>
+        </figcaption>
+      </figure>)}
+    </section>
+  </main>
+  <script src="../../scripts/case.js"></script>
+</Site>

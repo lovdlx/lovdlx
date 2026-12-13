@@ -1,0 +1,98 @@
+---
+import Site from '../layouts/Site.astro';
+import { sections, projectsBySection, assetPath, projectPath, yearLabel } from '../data/catalogue';
+import { disciplineNames, contextNames } from '../data/taxonomy';
+const { section = 'design' } = Astro.props;
+const { label } = sections[section];
+const projects = projectsBySection(section);
+const years = [...new Set(projects.map(p => p.year))].sort((a, b) => b - a);
+const props = projects.map(({ slug, code, year, title, disciplines, contexts, source, cover, gallery, mediaStatus }) => ({
+  slug, code, year, title, disciplines, contexts, source, mediaStatus, href: projectPath(slug),
+  frames: [...new Map([cover, ...gallery].filter(Boolean).map(media => [media.poster || media.src, media])).values()].map(media => ({
+    alt: media.alt, width: media.width, height: media.height, src: assetPath(media.poster || media.src),
+  })),
+}));
+const [first] = props;
+const [firstFrame] = first.frames;
+const count = String(first.frames.length).padStart(2, '0');
+const payload = JSON.stringify(props).replace(/</g, '\\u003c');
+const controls = [
+  { key: 'view', heading: 'View', choices: [['index', 'Index'], ['grid', 'Grid']] },
+  { key: 'sort', heading: 'Sort', choices: [['year', 'By year'], ['group', 'By discipline']] },
+  { key: 'discipline', heading: 'Discipline', choices: [['all', 'All'], ...Object.entries(disciplineNames).filter(([key]) => projects.some(p => section === 'all' ? p.disciplines.includes(key) : p.disciplines[0] === key))] },
+  { key: 'context', heading: 'Context', choices: [['all', 'All'], ...Object.entries(contextNames).filter(([key]) => projects.some(p => p.contexts.includes(key)))] },
+  { key: 'year', heading: 'Year', choices: [['all', 'All'], ...years.map(year => [String(year), yearLabel(year)])] },
+];
+---
+<Site title={`${label} — LOVDLX`} section={section}>
+  <main id="content" class="archive" data-view="index" data-index data-section={section}>
+    <h1 class="visually-hidden">{label}</h1>
+    <section class="archive-rail" aria-label="Project index">
+      <div class="rail-tools">
+      <div class="archive-controls" data-controls>
+        {controls.map(({ key, heading, choices }) => <fieldset class="controls-group">
+          <legend class="metadata">{heading}</legend>
+          <div class="control-options">
+            {choices.map(([value, name], index) => <button type="button" class="control" data-key={key} data-value={value} aria-pressed={index === 0}>{name}</button>)}
+          </div>
+        </fieldset>)}
+        <div class="filter-summary">
+          <span class="metadata" role="status" data-result-count>{projects.length} projects</span>
+          <button type="button" class="filter-reset" data-clear-filters hidden>Clear filters</button>
+        </div>
+      </div>
+      <p class="grid-intro">Semyon Shvetsov <span>Art direction &amp; visual design</span></p>
+      </div>
+      <div class="index-only">
+        <div class="row-head project-columns metadata" aria-hidden="true"><span>Project</span><span>Discipline</span><span>Year</span><span>Code</span></div>
+        <div data-rows>
+          {years.map(year => <section aria-label={`Projects · ${yearLabel(year)}`}>
+            <h2 class="project-group metadata">{yearLabel(year)}</h2>
+            <ul class="project-list">
+              {projects.filter(p => p.year === year).map(project => <li data-entry={project.slug}>
+                <a class="project-row project-columns" href={projectPath(project.slug)} data-project={project.slug} data-active={project.slug === first.slug ? '' : undefined}>
+                  <span class="row-title"><span class="row-marker metadata" aria-hidden="true">&gt;</span>{project.title}</span>
+                  <span class="row-role metadata" title={project.role} data-row-discipline>{disciplineNames[project.disciplines[0]]}</span>
+                  <span class="row-year metadata">{project.year ?? '—'}</span>
+                  <span class="row-code metadata">{project.code}</span>
+                  {project.cover && <img class="row-thumb" src={assetPath(project.cover.thumbnail)} alt="" width="44" height="44" loading="lazy" decoding="async" />}
+                </a>
+              </li>)}
+            </ul>
+          </section>)}
+        </div>
+      </div>
+    </section>
+    <aside class="preview" aria-label="Active project preview" data-preview>
+      <figure class="preview-figure">
+        <div class="preview-media" data-frames>
+          <img data-preview-image src={firstFrame?.src} alt={firstFrame?.alt || ''} width={firstFrame?.width} height={firstFrame?.height} hidden={!firstFrame} fetchpriority="high" />
+          <p class="media-placeholder metadata" data-preview-placeholder hidden={Boolean(firstFrame)}>{first.mediaStatus || 'Video'}</p>
+        </div>
+        <figcaption class="preview-caption">
+          <h2 data-preview-title>{first.title}</h2>
+          <p class="metadata" data-preview-meta>{`${first.code}${first.year ? ` — ${first.year}` : ''} [${disciplineNames[first.disciplines[0]]}]`}</p>
+          <div class="preview-actions">
+            <div class="frame-controls metadata" data-frame-controls hidden={!firstFrame}>
+              <button type="button" data-step="-1" aria-label="Previous preview frame">←</button>
+              <span data-counter>{`01 / ${count}`}</span>
+              <button type="button" data-step="1" aria-label="Next preview frame">→</button>
+            </div>
+            <a data-open href={projectPath(first.slug)}>Open <span aria-hidden="true">→</span></a>
+          </div>
+        </figcaption>
+      </figure>
+    </aside>
+    <div class="grid-only" data-grid hidden aria-label="Project grid">
+      {projects.map(project => <a class="tile" href={projectPath(project.slug)} data-tile={project.slug}>
+        <div data-tile-image data-src={project.cover && assetPath(project.cover.src)} data-alt={project.cover?.alt} data-width={project.cover?.width} data-height={project.cover?.height}>
+          {!project.cover && <span class="media-placeholder metadata">{project.mediaStatus || 'Video'}</span>}
+        </div>
+        <span class="tile-caption"><span>{project.title}</span><span class="metadata">{project.year ?? '—'}</span></span>
+      </a>)}
+    </div>
+    <noscript><p class="noscript">Enable JavaScript for filters and previews. Each project link opens its gallery.</p></noscript>
+    <script type="application/json" id="archive-data" is:inline set:html={payload}></script>
+  </main>
+  <script src="../scripts/archive.js"></script>
+</Site>

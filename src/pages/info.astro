@@ -1,0 +1,27 @@
+---
+import Site from '../layouts/Site.astro';
+import { contacts } from '../data/catalogue';
+---
+<Site title="Info — LOVDLX" section="info">
+  <main id="content" class="info-layout">
+    <h1>Info</h1>
+    <div class="info-content">
+      <section>
+        <h2>Semyon Shvetsov</h2>
+        <p>Multidisciplinary designer and visual artist based in Moscow. I work across visual identity, art direction, packaging and graphics for music and culture. I started in clothing design, where I developed an interest in working across formats.</p>
+      </section>
+      <section>
+        <h2 class="metadata">Services</h2>
+        <ul class="info-list"><li>Art direction and visual communication</li><li>Brand identity and packaging</li><li>Music artwork, print and editorial design</li></ul>
+      </section>
+      <section>
+        <h2 class="metadata">Contact</h2>
+        <ul class="info-list">{contacts.map(([name, url]) => <li><a href={url}>{name}</a></li>)}</ul>
+      </section>
+      <section>
+        <h2 class="metadata">Previous portfolios</h2>
+        <ul class="info-list"><li><a href="https://lovdlx-folio.framer.website/">Framer portfolio</a></li></ul>
+      </section>
+    </div>
+  </main>
+</Site>

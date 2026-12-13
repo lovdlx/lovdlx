@@ -1,18 +1,16 @@
-name: Deploy Portfolio to GitHub Pages
+name: Deploy LOVDLX to GitHub Pages
 
 on:
   push:
-    branches: ['main']
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: 'pages'
-  cancel-in-progress: true
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -20,51 +18,36 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Setup Node
+      - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: 'npm'
-
+          cache: npm
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
       - name: Install dependencies
         run: npm ci
-
-      - name: Determine base path and site URL
-        id: base
-        run: |
-          OWNER="${GITHUB_REPOSITORY%%/*}"
-          REPO_NAME="${GITHUB_REPOSITORY#*/}"
-          if [[ -f "public/CNAME" && -s "public/CNAME" ]]; then
-            DOMAIN="$(tr -d '[:space:]' < public/CNAME)"
-            echo "path=/" >> $GITHUB_OUTPUT
-            echo "url=https://${DOMAIN}" >> $GITHUB_OUTPUT
-          elif [[ "$REPO_NAME" == *.github.io ]]; then
-            echo "path=/" >> $GITHUB_OUTPUT
-            echo "url=https://${REPO_NAME}" >> $GITHUB_OUTPUT
-          else
-            echo "path=/${REPO_NAME}/" >> $GITHUB_OUTPUT
-            echo "url=https://${OWNER}.github.io/${REPO_NAME}" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Build static site
+      - name: Build
         env:
-          BASE_PATH: ${{ steps.base.outputs.path }}
-          SITE_URL: ${{ steps.base.outputs.url }}
+          LOVDLX_BASE: ${{ steps.pages.outputs.base_path }}/
+          ASTRO_TELEMETRY_DISABLED: 1
         run: npm run build
-
-      - name: Upload artifact
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: dist
 
   deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

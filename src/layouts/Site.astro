@@ -1,0 +1,52 @@
+---
+import '@fontsource/manrope/latin-300.css';
+import '@fontsource/manrope/cyrillic-300.css';
+import '@fontsource/manrope/latin-400.css';
+import '@fontsource/manrope/cyrillic-400.css';
+import '@fontsource/manrope/latin-500.css';
+import '@fontsource/manrope/cyrillic-500.css';
+import '../styles/site.css';
+import { contacts, sections } from '../data/catalogue';
+const { title = 'LOVDLX — Design', description = 'The project archive of Semyon Shvetsov, art director and visual designer.', section = 'design' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ffffff" />
+    <title>{title}</title>
+  </head>
+  <body data-archive-path={sections.all.path}>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href={sections.all.path} aria-label="LOVDLX — All work" data-reset>LOVDLX</a>
+      <nav class="site-nav" aria-label="Main">
+        {Object.entries(sections).map(([key, { label, path }]) => <a data-nav={key} href={path} aria-current={section === key ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <time class="clock metadata" data-clock aria-label="Local time in Moscow">Moscow · GMT + 3</time>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <nav aria-label="Contact links">{contacts.map(([name, url]) => <a href={url}>{name}</a>)}</nav>
+      <span class="metadata">© LOVDLX ARCHIVE</span>
+    </footer>
+    <script>
+      const clock = document.querySelector<HTMLTimeElement>('[data-clock]');
+      if (clock) {
+        const formatter = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Moscow', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'shortOffset',
+        });
+        const updateClock = () => {
+          const now = new Date();
+          const parts = Object.fromEntries(formatter.formatToParts(now).map(({ type, value }) => [type, value]));
+          clock.textContent = `${parts.hour}:${parts.minute} (${parts.timeZoneName.replace(/([+\u2212-])/, ' $1 ')})`;
+          clock.dateTime = now.toISOString();
+        };
+        updateClock();
+        window.setInterval(updateClock, 1000);
+      }
+    </script>
+  </body>
+</html>

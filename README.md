@@ -1,32 +1,30 @@
-# Editorial Portfolio (GitHub Pages)
+# LOVDLX Archive
 
-Минималистичное редакционное портфолио с горизонтальной витриной на десктопе, фиксированным `-90deg` сайдбаром, автосворачиванием меню при скролле, страницей кейса и Visual Diary.
+Portfolio of Semyon Shvetsov, art director and visual designer.
 
-## Локальный запуск
+Published at [lovdlx.github.io/lovdlx](https://lovdlx.github.io/lovdlx/).
 
-```bash
-npm install
+## Development
+
+Use Node.js 22.12 or newer.
+
+```sh
+npm ci
 npm run dev
 ```
 
-## Как наполнить своими проектами
+## Publish
 
-1. **Имя, био и контакты:** отредактируйте `src/data/site.ts`.
-2. **Проекты:** отредактируйте массив `PROJECTS` в `src/data/projects.ts`.
-   - Кладите оптимизированные WebP-фото и короткие MP4-видео в `public/media/<slug>/` и указывайте пути вида `media/cose/cover.webp` (или внешние URL с Cloudflare R2).
-   - Поддерживаются оба типа медиа: `kind: 'image'` и `kind: 'video'`.
-3. **Visual Diary:** отредактируйте `src/data/diary.ts`.
-4. **Шрифт:** по умолчанию подключён *Newsreader Light* (Google Fonts). Если есть локальный `TimesNow-Light.woff2`, положите его в `public/fonts/` и раскомментируйте `@font-face` в `src/styles/tokens.css`.
+A push to `main` builds and publishes the site through GitHub Actions.
 
-## Бесплатный деплой на GitHub Pages
+For a local build with the GitHub Pages path:
 
-1. Создайте репозиторий на GitHub (например, `username.github.io` для корня домена или `portfolio` для `username.github.io/portfolio/`).
-2. Запушьте код в ветку `main`:
-   ```bash
-   git init && git add . && git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<USERNAME>/<REPO>.git
-   git push -u origin main
-   ```
-3. В настройках репозитория откройте **Settings → Pages → Source: GitHub Actions**.
-4. Workflow `.github/workflows/deploy.yml` сам соберёт проект и опубликует сайт.
+```sh
+LOVDLX_BASE=/lovdlx/ npm run build
+```
+
+## Content
+
+Projects and media are stored in `src/data/projects.json` and `public/media/`.
+The order in ALL is stored in `src/data/all-order.json`.
+The primary discipline determines whether a project appears in Design, A-Dir or Video.
